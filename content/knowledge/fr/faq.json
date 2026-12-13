@@ -1,0 +1,147 @@
+[
+  {
+    "id": "faq1",
+    "name": "Creator Studio est-il réellement gratuit ?",
+    "description": "Oui. Les ressources et la formation sont gratuites. Les services de création externes ont leurs propres tarifs."
+  },
+  {
+    "id": "faq2",
+    "name": "Dois-je télécharger le logiciel ?",
+    "description": "Non. La version web permet d'accéder aux ressources et au mode Assistant externe sans téléchargement. L'application Windows propose notamment l'assistant ChatGPT intégré pour les comptes éligibles."
+  },
+  {
+    "id": "faq3",
+    "name": "ChatGPT Plus est-il obligatoire ?",
+    "description": "Non. Tu peux commencer avec ChatGPT gratuit, Claude, Gemini ou un autre assistant en mode externe. ChatGPT Plus est recommandé pour une utilisation régulière."
+  },
+  {
+    "id": "faq4",
+    "name": "Puis-je utiliser Claude ?",
+    "description": "Oui. Creator Studio peut préparer des instructions à transmettre à Claude. Tu peux ensuite enregistrer sa réponse dans ton projet."
+  },
+  {
+    "id": "faq5",
+    "name": "Puis-je générer des images directement dans Creator Studio ?",
+    "description": "Non. Prépare le prompt dans le studio puis génère l’image sur le site de ChatGPT. Gemini est une alternative."
+  },
+  {
+    "id": "faq6",
+    "name": "Pourquoi mon personnage change-t-il de visage ?",
+    "description": "Le générateur peut interpréter différemment une description d'une scène à l'autre. Utilise une référence visuelle stable, réutilise les caractéristiques du personnage et évite les transformations ou mouvements trop complexes."
+  },
+  {
+    "id": "faq7",
+    "name": "Pourquoi les vêtements changent-ils ?",
+    "description": "Les vêtements doivent être décrits précisément et rester présents dans les références utilisées. Réutilise les mêmes caractéristiques dans les prompts et demande une correction ciblée si nécessaire."
+  },
+  {
+    "id": "faq8",
+    "name": "Pourquoi le décor change-t-il ?",
+    "description": "Prépare une description fixe du lieu et une référence visuelle du décor. Réutilise-les pour les scènes suivantes."
+  },
+  {
+    "id": "faq9",
+    "name": "Pourquoi Grok invente-t-il des dialogues ?",
+    "description": "Le prompt peut manquer de précision. Fournis les répliques exactes, indique clairement le locuteur et distingue les passages parlés des moments silencieux."
+  },
+  {
+    "id": "faq10",
+    "name": "Pourquoi les personnages parlent-ils en même temps ?",
+    "description": "Le minutage ou l'attribution des dialogues peut être ambigu. Sépare les prises de parole et précise que l'autre personnage doit rester silencieux pendant chaque réplique."
+  },
+  {
+    "id": "faq11",
+    "name": "Pourquoi la voix change-t-elle entre les animations ?",
+    "description": "Les générations indépendantes peuvent produire des voix différentes. Réutilise une description vocale stable ou refais le doublage avec ElevenLabs."
+  },
+  {
+    "id": "faq12",
+    "name": "Dois-je refaire une animation si sa voix est mauvaise ?",
+    "description": "Pas nécessairement. Si l'image animée est satisfaisante, tu peux remplacer la piste audio dans CapCut."
+  },
+  {
+    "id": "faq13",
+    "name": "Comment éviter une voix robotique ?",
+    "description": "Demande une voix naturelle, expressive et adaptée au personnage. Décris son intonation, son rythme et son émotion. Si le résultat reste mauvais, utilise un générateur vocal spécialisé."
+  },
+  {
+    "id": "faq14",
+    "name": "Pourquoi la caméra change-t-elle brutalement de côté ?",
+    "description": "Le mouvement demandé peut être ambigu ou incohérent avec le décor. Décris le trajet de la caméra, les positions initiales et la disposition de la scène."
+  },
+  {
+    "id": "faq15",
+    "name": "Faut-il utiliser plusieurs images pour chaque animation ?",
+    "description": "Non. Privilégie une seule image initiale. Ajoute une autre référence seulement lorsqu'elle apporte une information visuelle réellement nécessaire et que l'outil prend en charge ce fonctionnement."
+  },
+  {
+    "id": "faq16",
+    "name": "Comment rendre une animation moins statique ?",
+    "description": "Ajoute un mouvement de caméra cohérent, des gestes précis, des changements d'expression et une progression de l'action. Ne rends pas la scène complexe uniquement pour ajouter du mouvement."
+  },
+  {
+    "id": "faq17",
+    "name": "Comment choisir la durée d'une animation ?",
+    "description": "Adapte-la au nombre d'actions et à la longueur des dialogues. Vérifie que le texte peut être prononcé naturellement pendant la durée choisie."
+  },
+  {
+    "id": "faq18",
+    "name": "Comment économiser mes crédits Grok ?",
+    "description": "Valide d'abord tes images, simplifie les animations trop complexes et évite de régénérer une vidéo uniquement pour corriger son audio."
+  },
+  {
+    "id": "faq19",
+    "name": "Pourquoi mon IA modifie-t-elle le scénario ?",
+    "description": "Utilise TikTok Story Director et précise que les éléments déjà validés doivent rester inchangés. Demande uniquement les modifications nécessaires."
+  },
+  {
+    "id": "faq20",
+    "name": "Quelle résolution utiliser ?",
+    "description": "Pour une vidéo TikTok verticale, 1080 × 1920 constitue une cible recommandée à l'export. Elle ne garantit pas la qualité du contenu source ni sa monétisation."
+  },
+  {
+    "id": "faq21",
+    "name": "Puis-je utiliser les voix gratuites d'ElevenLabs pour des vidéos monétisées ?",
+    "description": "L’offre gratuite est réservée à l’usage non commercial avec attribution. Vérifie les conditions d'utilisation et choisis une offre autorisant explicitement ton usage."
+  },
+  {
+    "id": "faq22",
+    "name": "Comment produire une vidéo plus rapidement ?",
+    "description": "Prépare toutes les scènes avant de générer les médias, réutilise les références et regroupe les tâches similaires. Évite les corrections qui nécessitent de recommencer des éléments déjà validés."
+  },
+  {
+    "id": "faq23",
+    "name": "Est-ce que cette méthode garantit des vues ?",
+    "description": "Non. Elle aide à améliorer la qualité et l'organisation des productions, mais les performances dépendent de nombreux facteurs."
+  },
+  {
+    "id": "faq24",
+    "name": "Puis-je créer une vidéo sans abonnement payant ?",
+    "description": "Tu peux apprendre et préparer une production gratuitement. La génération complète des médias dépend ensuite des quotas et conditions des services externes utilisés."
+  },
+  {
+    "id": "faq25",
+    "name": "Mes projets sont-ils sauvegardés ?",
+    "description": "Les projets sont enregistrés localement dans Creator Studio. La version web utilise le stockage du navigateur et l'application desktop conserve les données sur l'ordinateur.\n\nIl est recommandé d'exporter régulièrement ses projets, notamment avant de supprimer les données de son navigateur."
+  },
+  {
+    "id": "faq26",
+    "name": "Mes projets sont-ils synchronisés entre plusieurs appareils ?",
+    "description": "Non. Aucune synchronisation cloud automatique n'est actuellement proposée. Tu peux exporter un projet puis l'importer sur un autre appareil compatible."
+  },
+  {
+    "id": "faq27",
+    "name": "L'assistant peut-il analyser mes images ?",
+    "description": "L'application desktop peut transmettre des images à un modèle compatible lorsque cette fonctionnalité est disponible et que l'utilisateur l'autorise. En mode externe, tu peux joindre toi-même les images dans le service utilisé."
+  },
+  {
+    "id": "faq28",
+    "name": "Puis-je utiliser mes propres prompts ?",
+    "description": "Oui. Tu peux rédiger, modifier, enregistrer et réutiliser tes propres prompts indépendamment de la bibliothèque fournie."
+  },
+  {
+    "id": "faq29",
+    "name": "Quel outil choisir pour animer ?",
+    "description": "Commence avec Grok. Google Flow peut être économique selon tes crédits. Pour des mouvements complexes, étudie Seedance 2.5 si ton budget le permet."
+  }
+]

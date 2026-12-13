@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5-1",
+    "name": "From still to motion",
+    "category": "Module 5 · Animating with Grok",
+    "body": "The still anchors the opening composition. Describe what changes next, including eye direction, gesture, camera and dialogue. A clear starting pose reduces ambiguity.",
+    "media": "8.webp",
+    "description": "5.1  ·  The still anchors the opening composition."
+  },
+  {
+    "id": "5-2",
+    "name": "Choose a duration",
+    "category": "Module 5 · Animating with Grok",
+    "body": "The documented workflow uses 6, 10 or 15 seconds when offered. Check the actual interface. A glance may take one short clip while an exchange may need two. Time speech first.",
+    "description": "5.2  ·  The documented workflow uses 6, 10 or 15 seconds when offered."
+  },
+  {
+    "id": "5-3",
+    "name": "How many images?",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Start with one still. If a major change needs a second reference, use a timed input around second three only where supported. A camera move alone rarely needs a new still.",
+    "description": "5.3  ·  Start with one still."
+  },
+  {
+    "id": "5-4",
+    "name": "Write a motion prompt",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Keep settings and attachments outside the creative block. Inside, specify the opening state, local time cues, physical action, expression, camera, approved speech, sound and exact final pose.\n\nAnimation Director separates duration, format and attachments from the copyable block. Its working target of 720 × 1280 differs from the final export. For each move, give local times, subject and final framing.",
+    "description": "5.4  ·  Keep settings and attachments outside the creative block."
+  },
+  {
+    "id": "5-5",
+    "name": "Time two speakers",
+    "category": "Module 5 · Animating with Grok",
+    "body": "For a six-second exchange, give speaker A 0–2.5 seconds and B 2.5–5.5 seconds. Hold the final half second in silence. Read both lines aloud and split the shot if delivery sounds rushed.\n\nTry “Tu savais ?” followed by “Depuis hier.” Check the listener’s lips stay still and keep the last half-second for a reaction.",
+    "description": "5.5  ·  For a six-second exchange, give speaker A 0–2.5 seconds and B 2.5–5.5 seconds."
+  },
+  {
+    "id": "5-6",
+    "name": "Direct the camera",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Use a slow push for discovery or pull back to reveal scale. Specify where the camera starts and ends. Stay on one side of the action axis. Avoid combining a fast orbit with a complex gesture.",
+    "media": "7.webp",
+    "description": "5.6  ·  Use a slow push for discovery or pull back to reveal scale."
+  },
+  {
+    "id": "5-7",
+    "name": "Act with visible details",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Turn abstract emotion into physical beats. A nervous character glances away, hesitates and grips a sleeve. Let the expression develop before cutting away.",
+    "media": "9.webp",
+    "description": "5.7  ·  Turn abstract emotion into physical beats."
+  },
+  {
+    "id": "5-8",
+    "name": "Match the cut",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Lock faces, clothing and landmarks. Write down the exit pose, gaze and emotional state. Check the last frame against the next opening, especially the hand holding a prop.",
+    "media": "1.webp",
+    "description": "5.8  ·  Lock faces, clothing and landmarks."
+  },
+  {
+    "id": "5-9",
+    "name": "Voices and accents",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Describe a natural expressive voice with a consistent regional accent when appropriate. Give each character a separate speaking window. Keep non-speakers silent with relaxed lips.",
+    "description": "5.9  ·  Describe a natural expressive voice with a consistent regional accent when appropriate."
+  },
+  {
+    "id": "5-10",
+    "name": "Control sound",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Ask for room tone and only sounds motivated by action. Leave generated music out so you can mix later. Lower or replace noisy audio in the editor.",
+    "description": "5.10  ·  Ask for room tone and only sounds motivated by action."
+  },
+  {
+    "id": "5-11",
+    "name": "Repair a failed take",
+    "category": "Module 5 · Animating with Grok",
+    "body": "Simplify motion for face drift, isolate lines for swapped speakers and state fixed positions for camera flips. Split crowded actions. Keep a good picture and replace bad sound separately.",
+    "description": "5.11  ·  Simplify motion for face drift, isolate lines for swapped speakers and state fixed positions for camera flips."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "slides": [
+    [
+      "Welcome to Creator Studio",
+      "Learn for free without an account. ChatGPT Plus is recommended for regular use."
+    ],
+    [
+      "Plan your videos",
+      "Plan the story and make images in ChatGPT, animate in Grok and edit in CapCut. Replace voices in ElevenLabs if needed."
+    ],
+    [
+      "The three skills",
+      "Start with the Master Prompt for the whole production. Use a specialist skill to explore one step in depth."
+    ],
+    [
+      "Learn for free",
+      "Follow six short chapters at your own pace. Three specialist skills help you write, illustrate and animate."
+    ]
+  ],
+  "skills": [
+    "Build a story, write dialogue and plan episodes for your series.",
+    "Describe your characters and compose consistent scenes across shots.",
+    "Direct the camera, time dialogue and choreograph each character’s movements."
+  ],
+  "tools": [
+    "From idea to images, animation prompts and voice scripts.",
+    "Animate stills and direct camera movement, gestures and dialogue.",
+    "Optional narration or voice replacement.",
+    "Edit shots, sync voices, add subtitles and export.",
+    "An alternative to ChatGPT for images.",
+    "An alternative for scripts, dialogue and text prompts.",
+    "Animation may cost less with existing Google credits.",
+    "High-end option for complex interactions, potentially at a higher cost."
+  ]
+}

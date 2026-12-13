@@ -1,0 +1,12 @@
+[
+  {
+    "id": "quick",
+    "name": "Bien débuter",
+    "description": "Trouve ton idée — Définis le concept de ton histoire, son personnage principal et le problème qu'il devra résoudre. Dans ChatGPT, utilise TikTok Story Director pour développer ton scénario.\nPrépare ton histoire — Découpe ton scénario en scènes. Définis tes personnages, leurs dialogues, les lieux et les actions importantes. Ne commence pas à générer les images avant de savoir ce que tu veux raconter.\nCrée tes images — Utilise TikTok Image Prompt Creator pour obtenir des prompts détaillés. Copie ensuite les prompts dans ChatGPT ou, en alternative, dans Gemini. Conserve tes références visuelles pour garantir la cohérence des personnages.\nAnime tes images — Utilise TikTok Animation Director pour préparer les mouvements, les dialogues, les expressions et les déplacements de caméra. Copie les prompts dans Grok et ajoute les images correspondantes.\nAméliore les voix — Si les voix générées par Grok sont satisfaisantes, conserve-les. Sinon, utilise ElevenLabs pour produire une voix off ou refaire certains dialogues.\nMonte et exporte — Assemble tes animations dans CapCut. Supprime les passages inutiles, synchronise les voix et ajoute les sous-titres ou bruitages nécessaires. Pour TikTok, un export vertical 1080 × 1920 constitue une bonne cible de qualité."
+  },
+  {
+    "id": "studio",
+    "name": "Creator Studio",
+    "description": "Les ressources sont gratuites sans compte. Sur le Web utilise le mode externe. Sur Windows, les comptes ChatGPT Plus et Pro éligibles peuvent se connecter dans Paramètres et utiliser leur quota personnel pour du texte. Seuls les modèles retournés pour le compte sont proposés. En mode externe choisis ChatGPT, Claude, Gemini ou Autre, sélectionne un ou plusieurs skills, vérifie et copie le contexte, joins manuellement les fichiers et, si tu le souhaites, colle la réponse pour l’enregistrer. Aucun accès API en mode externe. Les projets restent locaux. Exporte le JSON depuis la vue d’ensemble du projet et importe-le dans Mes projets. Rejoue la présentation dans Paramètres."
+  }
+]

@@ -1,0 +1,14 @@
+interface:
+  display_name: TikTok Story Director
+  short_description: Scénario et préproduction TikTok 3D
+  default_prompt: Utilise $tiktok-story-director pour développer mon idée en scénario
+    TikTok 3D, puis prépare le découpage après ma validation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

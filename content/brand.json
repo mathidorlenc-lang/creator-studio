@@ -1,0 +1,15 @@
+{
+  "name": "Creator Studio",
+  "repository": "https://github.com/mathidorlenc-lang/creator-studio",
+  "releases": "",
+  "accent": "#75d9ff",
+  "description": "Préparez vos vidéos IA gratuitement. Scénarios, personnages, skills et prompts, sans installation.",
+  "site": "https://mathidorlenc-lang.github.io/creator-studio/",
+  "issues": "",
+  "discussions": "",
+  "contribute": "",
+  "windows": "https://github.com/mathidorlenc-lang/creator-studio/releases/download/v0.8.1/Creator-Studio-Portable.zip",
+  "portable": "",
+  "checksums": "",
+  "releaseReady": true
+}

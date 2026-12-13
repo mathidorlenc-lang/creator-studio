@@ -1,0 +1,14 @@
+interface:
+  display_name: TikTok Animation Director
+  short_description: Prompts vidéo TikTok 9:16 pour Grok Imagine
+  default_prompt: Utilise $tiktok-animation-director pour préparer le prompt Grok
+    Imagine de mon animation 4 à partir du découpage et des images validées.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

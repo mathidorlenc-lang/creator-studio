@@ -1,0 +1,55 @@
+[
+  {
+    "id": "4-1",
+    "name": "Anatomie d'un bon prompt d'image",
+    "category": "Module 4 · Création d’images",
+    "body": "Un prompt efficace doit décrire précisément l'image que tu souhaites obtenir.\n\nIl peut comprendre :\n\n1. Le format.\n2. Le style graphique.\n3. Les personnages présents.\n4. Le décor.\n5. Le cadrage.\n6. La position des personnages.\n7. Leur orientation.\n8. Leur regard.\n9. Leur expression.\n10. L'éclairage.\n11. Les éléments importants.\n12. Les contraintes techniques.\n\nLes prompts visuels peuvent être rédigés en anglais pour faciliter leur réutilisation entre différents outils.\n\nIl n'est pas nécessaire d'accumuler des centaines d'adjectifs.\n\nPrivilégie des instructions visuelles concrètes.\n\nUne longueur d'environ 120 à 180 mots peut constituer une bonne base pour une scène détaillée, mais la précision prime sur le nombre de mots.\n\nLa fiche Image Prompt Creator place le rôle du plan et les références à joindre au-dessus du bloc. Dans le texte anglais, remplace « same character as before » par les traits visibles de la référence. Vise 120 à 180 mots lorsque le plan exige ce niveau de détail.",
+    "description": "4.1  ·  Un prompt efficace doit décrire précisément l'image que tu souhaites obtenir."
+  },
+  {
+    "id": "4-2",
+    "name": "Le format vertical",
+    "category": "Module 4 · Création d’images",
+    "body": "Pour TikTok, prépare dès le départ tes images au format vertical 9:16.\n\nUne image horizontale recadrée ultérieurement peut faire disparaître des personnages ou des éléments importants.\n\nPlace les sujets principaux dans une zone suffisamment lisible.\n\nAnticipe la présence éventuelle de sous-titres au montage et les éléments de l'interface TikTok.",
+    "media": "10.webp",
+    "description": "4.2  ·  Pour TikTok, prépare dès le départ tes images au format vertical 9:16."
+  },
+  {
+    "id": "4-3",
+    "name": "Varier les cadrages",
+    "category": "Module 4 · Création d’images",
+    "body": "Utilise différents types de plans :\n\n- Plan large pour présenter un lieu.\n- Plan moyen pour montrer une interaction.\n- Gros plan pour transmettre une émotion.\n- Plan par-dessus l'épaule pour un dialogue.\n- POV pour adopter le point de vue d'un personnage.\n- Contre-plongée pour accentuer une impression de puissance.\n- Plongée pour créer une impression de vulnérabilité ou montrer l'espace.\n\nNe choisis pas un cadrage uniquement parce qu'il est esthétique.\n\nIl doit servir la compréhension de l'histoire.",
+    "media": "3.webp",
+    "description": "4.3  ·  Utilise différents types de plans "
+  },
+  {
+    "id": "4-4",
+    "name": "La cohérence spatiale",
+    "category": "Module 4 · Création d’images",
+    "body": "Dans une même scène, les personnages et les objets doivent conserver des positions logiques.\n\nSi deux personnages discutent face à face, les changements de caméra doivent respecter la disposition de la pièce.\n\nÉvite les inversions arbitraires de gauche et de droite.\n\nLa règle des 180 degrés constitue un repère utile pour conserver une continuité compréhensible entre plusieurs plans.\n\nPrécise les directions des regards et les positions relatives.\n\nUn personnage qui parle doit regarder la personne à laquelle il s'adresse, sauf intention narrative différente.\n\nSur la photo des copies, repère le 15 à gauche et le 17 à droite. Imagine le plan suivant en gros plan. De quel côté le premier personnage doit-il regarder pour que le spectateur sache qui il observe ?",
+    "media": "1.webp",
+    "description": "4.4  ·  Dans une même scène, les personnages et les objets doivent conserver des positions logiques."
+  },
+  {
+    "id": "4-5",
+    "name": "Les décors",
+    "category": "Module 4 · Création d’images",
+    "body": "Lorsqu'un lieu revient plusieurs fois dans une histoire, prépare une description fixe du décor.\n\nTu peux également générer une image de référence du lieu sans personnages.\n\nRéutilise cette description et cette référence pour les scènes suivantes.\n\nCela limite les changements inattendus de mobilier, de fenêtres, de portes ou d'éclairage.",
+    "media": "7.webp",
+    "description": "4.5  ·  Lorsqu'un lieu revient plusieurs fois dans une histoire, prépare une description fixe du décor."
+  },
+  {
+    "id": "4-6",
+    "name": "Les erreurs fréquentes",
+    "category": "Module 4 · Création d’images",
+    "body": "Un générateur peut modifier le visage, les vêtements ou les proportions d'un personnage.\n\nIl peut également produire des mains incohérentes, déplacer un objet, inverser des personnages ou modifier le décor.\n\nLorsqu'une image est incorrecte, identifie précisément le problème.\n\nNe réécris pas systématiquement l'intégralité du prompt.\n\nDemande une correction ciblée en conservant les éléments déjà satisfaisants.\n\nExemple :\n\n« Conserve exactement le personnage, ses vêtements, le décor et l'éclairage. Corrige uniquement la direction de son regard pour qu'il regarde le personnage situé devant lui. »",
+    "description": "4.6  ·  Un générateur peut modifier le visage, les vêtements ou les proportions d'un personnage."
+  },
+  {
+    "id": "4-7",
+    "name": "Générer avec ChatGPT et envisager Gemini en alternative",
+    "category": "Module 4 · Création d’images",
+    "body": "Utilise TikTok Image Prompt Creator dans Creator Studio.\n\nCopie le prompt obtenu dans le générateur externe de ton choix.\n\nAjoute les références visuelles pertinentes.\n\nExamine attentivement le résultat avant de passer à l'animation.\n\nSi l'image est satisfaisante, enregistre-la et associe-la à la scène correspondante dans ton projet.",
+    "description": "4.7  ·  Utilise TikTok Image Prompt Creator dans Creator Studio."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://developers.openai.com/siwc/quickstart",
+    "checked": "2026-12-13",
+    "type": "account",
+    "update": "manual"
+  },
+  {
+    "url": "https://developers.openai.com/siwc/token-sharing-open-source/models-and-inference",
+    "checked": "2026-12-13",
+    "type": "models",
+    "update": "manual"
+  },
+  {
+    "url": "https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations",
+    "checked": "2026-12-13",
+    "type": "limits",
+    "update": "manual"
+  },
+  {
+    "url": "https://elevenlabs.io/pricing",
+    "checked": "2026-12-13",
+    "type": "credits",
+    "update": "manual"
+  },
+  {
+    "url": "https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content",
+    "checked": "2026-12-13",
+    "type": "AI",
+    "update": "manual"
+  },
+  {
+    "url": "https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-is-the-creator-rewards-program-different-from-the-tiktok-creator-fund",
+    "checked": "2026-12-13",
+    "type": "rewards",
+    "update": "manual"
+  },
+  {
+    "url": "https://developers.openai.com/siwc/token-sharing-open-source",
+    "checked": "2026-12-13",
+    "type": "OAuth",
+    "update": "manual"
+  },
+  {
+    "url": "https://support.google.com/gemini/answer/14286560",
+    "checked": "2026-12-13",
+    "type": "images",
+    "update": "manual"
+  },
+  {
+    "url": "https://docs.x.ai/developers/models/grok-imagine-video",
+    "checked": "2026-12-13",
+    "type": "video",
+    "update": "manual"
+  },
+  {
+    "url": "https://www.capcut.com/tools/add-subtitles-to-video",
+    "checked": "2026-12-13",
+    "type": "captions",
+    "update": "manual"
+  },
+  {
+    "url": "https://support.claude.com/fr/articles/16923645-commencer-avec-claude-docs",
+    "checked": "2026-12-13",
+    "type": "writing",
+    "update": "manual"
+  },
+  {
+    "url": "https://elevenlabs.io/text-to-speech",
+    "checked": "2026-12-13",
+    "type": "license",
+    "update": "manual"
+  },
+  {
+    "url": "https://support.google.com/flow/answer/16352836?hl=en",
+    "checked": "2026-12-13",
+    "type": "platform",
+    "update": "manual"
+  },
+  {
+    "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "checked": "2026-12-13",
+    "type": "platform",
+    "update": "manual"
+  },
+  {
+    "url": "https://chatgpt.com/pricing/",
+    "checked": "2026-12-13",
+    "type": "platform",
+    "update": "manual"
+  }
+]

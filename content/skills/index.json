@@ -1,0 +1,23 @@
+[
+  {
+    "id": "tiktok-story-director",
+    "name": "TikTok Story Director",
+    "description": "Scénario, personnages et découpage.",
+    "version": "Original",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "tiktok-image-prompt-creator",
+    "name": "TikTok Image Prompt Creator",
+    "description": "Prompts d’images et cohérence visuelle.",
+    "version": "Original",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "tiktok-animation-director",
+    "name": "TikTok Animation Director",
+    "description": "Actions, dialogues et mouvements de caméra.",
+    "version": "Original",
+    "date": "2026-12-13"
+  }
+]

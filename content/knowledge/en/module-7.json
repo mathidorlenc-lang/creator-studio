@@ -1,0 +1,44 @@
+[
+  {
+    "id": "7-1",
+    "name": "Organise files",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "Separate references, stills, clips, voices and exports. Use sortable names like 03B_take02. Keep approved takes separate from experiments.",
+    "description": "7.1  ·  Separate references, stills, clips, voices and exports."
+  },
+  {
+    "id": "7-2",
+    "name": "Assemble a rough cut",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "Start a vertical CapCut project. Import approved clips in script order and play through before adding effects. Check that entrances and exits connect.",
+    "description": "7.2  ·  Start a vertical CapCut project."
+  },
+  {
+    "id": "7-3",
+    "name": "Edit for rhythm",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "Trim empty starts and tails. Keep the pause that lets a discovery land. Compare a cut on motion with a cut just after the reaction.",
+    "description": "7.3  ·  Trim empty starts and tails."
+  },
+  {
+    "id": "7-4",
+    "name": "Mix for speech",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "Place voices first. Lower ambience under dialogue and fade changes in room tone. Listen through a phone speaker to catch buried words.",
+    "description": "7.4  ·  Place voices first."
+  },
+  {
+    "id": "7-5",
+    "name": "Readable subtitles",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "Correct automatic transcription, names and timing. Break lines by meaning and keep text away from faces and platform controls. Check the result at phone size.",
+    "description": "7.5  ·  Correct automatic transcription, names and timing."
+  },
+  {
+    "id": "7-6",
+    "name": "Export a vertical master",
+    "category": "Module 7 · Editing in CapCut",
+    "body": "For TikTok, aim for 1080 × 1920 in 9:16 if the source permits. Match frame rate to the clips. Upscaling cannot restore missing detail. Watch the exported file from start to finish.",
+    "description": "7.6  ·  For TikTok, aim for 1080 × 1920 in 9:16 if the source permits."
+  }
+]

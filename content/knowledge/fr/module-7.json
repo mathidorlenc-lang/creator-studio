@@ -1,0 +1,44 @@
+[
+  {
+    "id": "7-1",
+    "name": "Organiser les fichiers",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Avant le montage, classe tes images, tes animations et tes fichiers audio.\n\nUne nomenclature simple peut être utilisée :\n\n    IMAGE_01.png\n    IMAGE_02.png\n    ANIMATION_01.mp4\n    ANIMATION_02.mp4\n    VOIX_PERSONNAGE_01.mp3\n    VOIX_OFF_01.mp3\n\nConserve un ordre correspondant au découpage narratif.\n\nCela évite de perdre du temps à rechercher les fichiers.",
+    "description": "7.1  ·  Avant le montage, classe tes images, tes animations et tes fichiers audio."
+  },
+  {
+    "id": "7-2",
+    "name": "Importer les animations",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Crée un projet vertical dans CapCut.\n\nImporte les clips dans l'ordre de l'histoire.\n\nCommence par vérifier que le scénario est compréhensible avant d'ajouter des effets.\n\nSupprime les générations inutiles et les passages trop lents.",
+    "description": "7.2  ·  Crée un projet vertical dans CapCut."
+  },
+  {
+    "id": "7-3",
+    "name": "Le rythme",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Une bonne vidéo narrative doit maintenir l'attention sans devenir incompréhensible.\n\nSupprime les silences involontaires et les répétitions.\n\nAlterne les cadrages lorsque cela améliore la narration.\n\nÉvite de laisser une image figée trop longtemps sans raison.\n\nNe coupe pas systématiquement toutes les respirations naturelles des dialogues.",
+    "description": "7.3  ·  Une bonne vidéo narrative doit maintenir l'attention sans devenir incompréhensible."
+  },
+  {
+    "id": "7-4",
+    "name": "Le son",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Ajuste le volume des dialogues.\n\nAjoute les voix off ou les doublages lorsque cela est nécessaire.\n\nUtilise les bruitages et la musique avec discernement.\n\nVérifie les droits d'utilisation des pistes audio, notamment lorsque la vidéo sera monétisée.\n\nLa musique ne doit pas masquer les voix.",
+    "description": "7.4  ·  Ajuste le volume des dialogues."
+  },
+  {
+    "id": "7-5",
+    "name": "Les sous-titres",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Les sous-titres peuvent faciliter la compréhension, particulièrement lorsque les spectateurs regardent sans le son.\n\nUtilise une police lisible, une taille adaptée au téléphone et des couleurs suffisamment contrastées.\n\nVérifie manuellement la transcription des mots importants.\n\nÉvite de placer les sous-titres dans une zone masquée par les éléments de l'interface TikTok.",
+    "description": "7.5  ·  Les sous-titres peuvent faciliter la compréhension, particulièrement lorsque les spectateurs regardent sans le son."
+  },
+  {
+    "id": "7-6",
+    "name": "Exporter",
+    "category": "Module 7 · Montage avec CapCut",
+    "body": "Pour une vidéo verticale, un export 1080 × 1920 constitue une cible recommandée.\n\nLe format MP4 avec un encodage largement compatible est généralement adapté.\n\nConserve une fréquence d'images cohérente avec tes séquences sources.\n\nÉvite une compression excessive.\n\nLorsque les animations originales sont en 720p, un export en 1080p peut améliorer la compatibilité du fichier et éviter certaines compressions supplémentaires, mais il ne recrée pas les détails absents des images sources.\n\nUne résolution de 1080p ne garantit ni l'éligibilité à un programme de rémunération ni une meilleure diffusion algorithmique.",
+    "description": "7.6  ·  Pour une vidéo verticale, un export 1080 × 1920 constitue une cible recommandée."
+  }
+]

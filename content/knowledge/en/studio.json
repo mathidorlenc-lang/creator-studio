@@ -1,0 +1,12 @@
+[
+  {
+    "id": "quick",
+    "name": "Quick start",
+    "description": "Find an idea — Define a protagonist and a problem. In ChatGPT develop the concept with TikTok Story Director.\nPrepare the story — Divide the approved script into scenes. List characters, dialogue, locations and actions before creating stills.\nCreate stills — Use TikTok Image Prompt Creator. Take the prompts to ChatGPT or optionally Gemini. Save references for continuity.\nAnimate — Plan movement, expressions, dialogue and camera with TikTok Animation Director. Attach each still to its prompt in Grok.\nImprove the voices — Keep good speech. Use ElevenLabs for narration or replace only the lines that need it.\nEdit and export — Assemble clips in CapCut, trim, sync speech and add captions and effects. Aim for 1080 × 1920 for TikTok."
+  },
+  {
+    "id": "studio",
+    "name": "Creator Studio",
+    "description": "The free resource mode needs no account. On the web use external mode. On Windows eligible ChatGPT Plus and Pro users can connect in Settings and spend personal quotas on text. Only models returned for the account are shown. In external mode choose ChatGPT, Claude, Gemini or Other, select one or more skills, review and copy the context, attach files manually and paste the reply back to save it. No provider API connection in external mode. Projects stay local. Export a project from its overview and import the JSON in Projects. Settings replays the introduction."
+  }
+]

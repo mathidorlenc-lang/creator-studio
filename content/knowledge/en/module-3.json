@@ -1,0 +1,40 @@
+[
+  {
+    "id": "3-1",
+    "name": "Character sheets",
+    "category": "Module 3 · Characters and art direction",
+    "body": "Record age, proportions, face, hair, clothes, voice, posture and story role. Separate permanent features from emotional changes. Check whether a second artist could identify the character without a name.",
+    "media": "10.webp",
+    "description": "3.1  ·  Record age, proportions, face, hair, clothes, voice, posture and story role."
+  },
+  {
+    "id": "3-2",
+    "name": "A clean reference",
+    "category": "Module 3 · Characters and art direction",
+    "body": "Start with a relaxed full-body view on a plain background. Keep both hands and shoes in frame. Approve the face before adding a profile or close-up. Avoid dramatic lighting that hides colours.",
+    "media": "2.webp",
+    "description": "3.2  ·  Start with a relaxed full-body view on a plain background."
+  },
+  {
+    "id": "3-3",
+    "name": "Choose a visual style",
+    "category": "Module 3 · Characters and art direction",
+    "body": "Specify shape, materials and light. For prism glass, use translucent facets, restrained refraction, readable eyes and opaque fabric. Compare a close-up and a wide shot under the same light before committing.\n\nLook at the corridor portrait. Blue highlights break across the faceted face while the jacket stays opaque. Name the skin and fabric materials separately. Check that the eyes remain readable.",
+    "media": "3.webp",
+    "description": "3.3  ·  Specify shape, materials and light."
+  },
+  {
+    "id": "3-4",
+    "name": "Track variants",
+    "category": "Module 3 · Characters and art direction",
+    "body": "Keep the approved base and give each change a new ID. For a uniform and a winter coat, attach only the version needed in the shot. Preserve facial proportions and list the exact differences.",
+    "description": "3.4  ·  Keep the approved base and give each change a new ID."
+  },
+  {
+    "id": "3-5",
+    "name": "A stable voice",
+    "category": "Module 3 · Characters and art direction",
+    "body": "Save a short description of pitch, pace, accent and delivery with the character. Repeat it verbatim in every clip. Use one approved replacement voice in editing if timbre drifts.",
+    "description": "3.5  ·  Save a short description of pitch, pace, accent and delivery with the character."
+  }
+]

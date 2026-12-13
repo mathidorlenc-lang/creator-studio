@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5-1",
+    "name": "Le principe",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Une animation IA part d'une image fixe et d'instructions textuelles.\n\nL'image définit l'apparence initiale de la scène.\n\nLe prompt décrit ce qui doit se produire ensuite.\n\nIl doit notamment expliquer les mouvements, les actions, les expressions, les dialogues et la caméra.\n\nUne bonne image initiale facilite considérablement l'animation.",
+    "media": "8.webp",
+    "description": "5.1  ·  Une animation IA part d'une image fixe et d'instructions textuelles."
+  },
+  {
+    "id": "5-2",
+    "name": "Choisir la durée",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Dans le workflow documenté, les durées utilisées sont généralement 6, 10 ou 15 secondes.\n\nUtilise uniquement les durées réellement proposées par ton interface Grok, car elles peuvent évoluer selon les modèles et les abonnements.\n\nUne animation courte convient à une réaction, une révélation ou une action simple.\n\nUne durée plus importante peut être utile pour plusieurs répliques ou une action progressive.\n\nNe surcharge pas un clip de nombreuses actions et de longs dialogues.",
+    "description": "5.2  ·  Dans le workflow documenté, les durées utilisées sont généralement 6, 10 ou 15 secondes."
+  },
+  {
+    "id": "5-3",
+    "name": "Une image ou plusieurs images ?",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Privilégie une seule image initiale par animation.\n\nCette méthode limite les incohérences et réduit le nombre d'images à produire.\n\nUne seconde image peut être utile si la scène nécessite un changement visuel important que le générateur risque de mal interpréter.\n\nDans le workflow d'animation documenté, lorsque l'interface compatible le permet, une image est placée au début et une seconde éventuellement vers 3 secondes.\n\nVérifie que ton interface accepte ce réglage.\n\nNe crée pas deux images presque identiques uniquement pour obtenir un mouvement de caméra.\n\nCe mouvement peut souvent être décrit directement dans le prompt d'animation.",
+    "description": "5.3  ·  Privilégie une seule image initiale par animation."
+  },
+  {
+    "id": "5-4",
+    "name": "Construire un prompt d'animation",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Un prompt d'animation peut contenir :\n\n- L'état initial de la scène.\n- Le mouvement de caméra.\n- La chronologie des actions.\n- Les gestes des personnages.\n- Les expressions faciales.\n- Les dialogues.\n- L'identité vocale.\n- Les sons éventuels.\n- Les contraintes de continuité.\n- L'état final de la scène.\n\nLes instructions doivent être suffisamment précises pour éviter les interprétations incohérentes.\n\nNe laisse pas le générateur inventer un dialogue lorsque tu disposes déjà du texte exact.\n\nAnimation Director sépare durée, format et images du bloc à copier. Sa cible de travail de 720 × 1280 est distincte de l’export final. Pour chaque changement de cadre, note les secondes locales, le sujet suivi et la position d’arrivée.",
+    "description": "5.4  ·  Un prompt d'animation peut contenir "
+  },
+  {
+    "id": "5-5",
+    "name": "Minuter les dialogues",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Pour une animation contenant plusieurs personnages, indique clairement qui parle et à quel moment.\n\nExemple pédagogique pour un clip de 6 secondes :\n\n- 0 à 2,5 secondes : le premier personnage pose une question.\n- 2,5 à 5,5 secondes : le second personnage répond.\n- 5,5 à 6 secondes : réaction silencieuse.\n\nAdapte le minutage à la longueur réelle des répliques.\n\nVérifie en lisant les dialogues à voix haute qu'ils peuvent être prononcés naturellement pendant la durée prévue.\n\nNe force pas artificiellement un texte trop long dans un clip court.\n\nEssaie « Tu savais ? » puis « Depuis hier. » Le premier personnage se tait dès que le second commence. Observe les lèvres de celui qui écoute et conserve la dernière demi-seconde pour sa réaction.",
+    "description": "5.5  ·  Pour une animation contenant plusieurs personnages, indique clairement qui parle et à quel moment."
+  },
+  {
+    "id": "5-6",
+    "name": "Les mouvements de caméra",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Une vidéo doit sembler vivante.\n\nÉvite d'enchaîner uniquement des personnages immobiles face à une caméra fixe.\n\nUtilise des mouvements adaptés à la scène :\n\n- Travelling avant.\n- Travelling arrière.\n- Panoramique.\n- Léger mouvement latéral.\n- Caméra portée discrète.\n- Mouvement par-dessus l'épaule.\n- POV.\n- Contre-plongée progressive.\n\nCependant, un mouvement complexe augmente parfois le risque d'incohérence.\n\nLe mouvement doit rester physiquement plausible et préserver les positions des personnages.",
+    "media": "7.webp",
+    "description": "5.6  ·  Une vidéo doit sembler vivante."
+  },
+  {
+    "id": "5-7",
+    "name": "Les expressions et les gestes",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Décris les actions visibles.\n\nAu lieu d'indiquer seulement qu'un personnage est nerveux, précise qu'il hésite, évite le regard de son interlocuteur ou serre légèrement les mains.\n\nAu lieu d'indiquer seulement qu'il est en colère, décris la tension de son visage, sa posture et son intonation.\n\nL'émotion doit évoluer naturellement pendant la scène.",
+    "media": "9.webp",
+    "description": "5.7  ·  Décris les actions visibles."
+  },
+  {
+    "id": "5-8",
+    "name": "Maintenir la continuité",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Le générateur ne doit pas déplacer arbitrairement les personnages, modifier leurs vêtements ou transformer le décor.\n\nPrécise les caractéristiques à conserver.\n\nIndique également l'état final attendu : position, regard, posture et émotion.\n\nLorsqu'une scène se poursuit dans le clip suivant, vérifie que la transition reste cohérente.",
+    "media": "1.webp",
+    "description": "5.8  ·  Le générateur ne doit pas déplacer arbitrairement les personnages, modifier leurs vêtements ou transformer le décor."
+  },
+  {
+    "id": "5-9",
+    "name": "Les voix et les accents",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Les voix générées automatiquement peuvent être irrégulières.\n\nDemande une voix humaine, expressive et naturelle.\n\nSi l'histoire est en français métropolitain, précise-le lorsque nécessaire.\n\nConserve la même description de voix pour chaque personnage.\n\nÉvite les dialogues qui se chevauchent lorsque cela nuit à leur intelligibilité.",
+    "description": "5.9  ·  Les voix générées automatiquement peuvent être irrégulières."
+  },
+  {
+    "id": "5-10",
+    "name": "Les sons",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Notre méthode privilégie les animations sans musique de fond générée automatiquement.\n\nLes bruitages et ambiances naturelles peuvent être demandés lorsqu'ils servent réellement la scène.\n\nCela facilite le contrôle du son au montage.\n\nLorsque la vidéo contient une voix robotique, une musique indésirable ou des sons parasites, tu peux réduire ou remplacer la piste audio dans CapCut.",
+    "description": "5.10  ·  Notre méthode privilégie les animations sans musique de fond générée automatiquement."
+  },
+  {
+    "id": "5-11",
+    "name": "Corriger une animation ratée",
+    "category": "Module 5 · Animation avec Grok",
+    "body": "Avant de régénérer, identifie précisément le défaut.\n\nSi le personnage change de visage, simplifie les mouvements et renforce les références.\n\nSi les dialogues sont mal attribués, sépare clairement les locuteurs.\n\nSi la caméra change brutalement de côté, décris son déplacement et les positions initiales.\n\nSi le clip contient trop d'actions, divise-le en plusieurs séquences.\n\nSi seul le son est mauvais, conserve éventuellement la vidéo et refais le doublage.\n\nLa meilleure correction est souvent celle qui évite de régénérer des éléments déjà satisfaisants.",
+    "description": "5.11  ·  Avant de régénérer, identifie précisément le défaut."
+  }
+]

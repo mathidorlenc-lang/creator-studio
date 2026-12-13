@@ -1,0 +1,35 @@
+{
+  "slides": [
+    [
+      "Bienvenue dans Creator Studio",
+      "La formation est gratuite sans compte. ChatGPT Plus est conseillé pour créer régulièrement."
+    ],
+    [
+      "Crée tes vidéos",
+      "Prépare l’histoire et les images dans ChatGPT, anime dans Grok et monte dans CapCut. ElevenLabs peut remplacer une voix si nécessaire."
+    ],
+    [
+      "Les trois skills",
+      "Commence avec le Master Prompt pour guider toute la production. Utilise ensuite un skill pour approfondir une étape."
+    ],
+    [
+      "Apprends gratuitement",
+      "Six chapitres à ton rythme et trois skills pour écrire ton histoire, préparer tes images et les animer."
+    ]
+  ],
+  "skills": [
+    "Construis une histoire, écris les dialogues et découpe ta série en épisodes.",
+    "Décris tes personnages et compose des scènes cohérentes d’un plan à l’autre.",
+    "Dirige la caméra, minute les répliques et précise les gestes de chaque personnage."
+  ],
+  "tools": [
+    "De l’idée aux images, puis aux prompts d’animation et de doublage.",
+    "Anime tes images et dirige la caméra, les gestes et les dialogues.",
+    "Facultatif pour la narration ou pour remplacer une voix.",
+    "Assemble tes plans, cale les voix, sous-titre et exporte.",
+    "Alternative à ChatGPT pour les images.",
+    "Alternative pour le scénario, les dialogues et les prompts textuels.",
+    "Animation potentiellement plus économique selon tes crédits Google.",
+    "Animation haut de gamme pour les interactions complexes. Budget potentiellement supérieur."
+  ]
+}

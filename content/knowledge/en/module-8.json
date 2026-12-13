@@ -1,0 +1,45 @@
+[
+  {
+    "id": "8-1",
+    "name": "Approve before generating",
+    "category": "Module 8 · Credit management",
+    "body": "Validate script, dialogue timing and reference list first. Run one representative shot before committing credits to a batch.",
+    "description": "8.1  ·  Validate script, dialogue timing and reference list first."
+  },
+  {
+    "id": "8-2",
+    "name": "Reuse approved references",
+    "category": "Module 8 · Credit management",
+    "body": "Index characters, places and props. Reuse an approved background for a return visit. Attach only the relevant variant to avoid mixing outfits.",
+    "media": "2.webp",
+    "description": "8.2  ·  Index characters, places and props."
+  },
+  {
+    "id": "8-3",
+    "name": "Reduce complexity",
+    "category": "Module 8 · Credit management",
+    "body": "Limit each take to one central action. Split an entrance, argument and transformation at a clear pose rather than asking for all three at once.",
+    "description": "8.3  ·  Limit each take to one central action."
+  },
+  {
+    "id": "8-4",
+    "name": "Repair only what failed",
+    "category": "Module 8 · Credit management",
+    "body": "For a flawed voice, keep the image and dub. For a slow opening, trim. Regenerate only when editing cannot repair the defect.",
+    "description": "8.4  ·  For a flawed voice, keep the image and dub."
+  },
+  {
+    "id": "8-5",
+    "name": "Track usage",
+    "category": "Module 8 · Credit management",
+    "body": "Record service, model, date, cost per attempt and usable seconds. Compare cost per accepted clip. Check remaining credits in the service before another batch.",
+    "description": "8.5  ·  Record service, model, date, cost per attempt and usable seconds."
+  },
+  {
+    "id": "8-6",
+    "name": "Produce in batches",
+    "category": "Module 8 · Credit management",
+    "body": "Group scenes by location and wardrobe. Approve a small group before continuing. Check the final sequence in narrative order to catch continuity mistakes.",
+    "description": "8.6  ·  Group scenes by location and wardrobe."
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "faq1",
+    "name": "Is Creator Studio free?",
+    "description": "Yes. Resources and training are free. External creation services have their own pricing."
+  },
+  {
+    "id": "faq2",
+    "name": "Do I need to download anything?",
+    "description": "Use the web app for projects, learning and external exchange. Windows adds integrated ChatGPT for eligible accounts."
+  },
+  {
+    "id": "faq3",
+    "name": "Do I need ChatGPT Plus?",
+    "description": "No. Use resources without an account or start with a free external assistant. Windows integration requires an eligible account."
+  },
+  {
+    "id": "faq4",
+    "name": "Can I use Claude?",
+    "description": "Choose Claude in external mode, copy the instructions and question into Claude and optionally paste the answer back. No native connection is needed."
+  },
+  {
+    "id": "faq5",
+    "name": "Can I generate images here?",
+    "description": "No. Prepare the prompt in the studio, then generate the image on ChatGPT’s site. Gemini is an alternative."
+  },
+  {
+    "id": "faq6",
+    "name": "Why does the face change?",
+    "description": "Reuse a clear approved portrait. Remove conflicting variants and simplify head turns or camera moves."
+  },
+  {
+    "id": "faq7",
+    "name": "Why did the clothes change?",
+    "description": "Attach the correct outfit reference and specify colour, cut and material. Keep one variant per shot."
+  },
+  {
+    "id": "faq8",
+    "name": "Why did the room change?",
+    "description": "Attach a clean plate and specify fixed landmarks and light direction."
+  },
+  {
+    "id": "faq9",
+    "name": "Why does Grok invent lines?",
+    "description": "Quote the exact dialogue and explicitly exclude extra speech. For a silent take request no speech or narration."
+  },
+  {
+    "id": "faq10",
+    "name": "Why do speakers overlap?",
+    "description": "Give each speaker a time range. Keep the listener silent and allow a pause."
+  },
+  {
+    "id": "faq11",
+    "name": "Why does the voice change?",
+    "description": "Separate generations can drift. Repeat one voice profile or replace speech with a consistent voice."
+  },
+  {
+    "id": "faq12",
+    "name": "Should I redo the animation for poor audio?",
+    "description": "Keep the good picture. Mute the faulty line, dub and align the replacement in CapCut."
+  },
+  {
+    "id": "faq13",
+    "name": "How can I avoid robotic speech?",
+    "description": "Write short spoken phrases. Specify pace, emotion and accent. Leave breathing room."
+  },
+  {
+    "id": "faq14",
+    "name": "Why did the camera flip sides?",
+    "description": "State starting positions and direction. Keep the camera on one side of the axis."
+  },
+  {
+    "id": "faq15",
+    "name": "Do I always need multiple frames?",
+    "description": "Start with one. Only add a new reference for a change that motion instructions cannot convey and the tool supports."
+  },
+  {
+    "id": "faq16",
+    "name": "How do I add life to a still shot?",
+    "description": "Add a glance, breath or weight shift and a slow motivated camera move."
+  },
+  {
+    "id": "faq17",
+    "name": "How long should a clip be?",
+    "description": "Read the lines aloud with gestures. Pick an available duration that leaves room for reactions."
+  },
+  {
+    "id": "faq18",
+    "name": "How do I save Grok credits?",
+    "description": "Approve the opening image first. Simplify the action, reuse references and fix sound in editing."
+  },
+  {
+    "id": "faq19",
+    "name": "Why did the assistant rewrite my story?",
+    "description": "Mark approved lines as locked. Ask for a separate list of suggestions before approving any edits."
+  },
+  {
+    "id": "faq20",
+    "name": "Which resolution should I use?",
+    "description": "Aim for 1080 × 1920 for vertical delivery. It cannot restore missing source detail or guarantee monetisation."
+  },
+  {
+    "id": "faq21",
+    "name": "Can I monetise free ElevenLabs audio?",
+    "description": "No commercial licence is included in the free plan. Check the terms applicable when you generated the clip."
+  },
+  {
+    "id": "faq22",
+    "name": "How can I produce faster?",
+    "description": "Plan every scene first. Group shots by set, reuse references and protect approved work."
+  },
+  {
+    "id": "faq23",
+    "name": "Will this guarantee views?",
+    "description": "No. These steps help with quality and organisation. Audience response varies."
+  },
+  {
+    "id": "faq24",
+    "name": "Can I make a video without subscribing?",
+    "description": "Learning and planning are free. Completing the media depends on provider terms and available quotas."
+  },
+  {
+    "id": "faq25",
+    "name": "Are projects saved?",
+    "description": "The web app stores them in this browser. Windows stores them locally on disk. Export regularly, especially before clearing site data."
+  },
+  {
+    "id": "faq26",
+    "name": "Do projects sync across devices?",
+    "description": "No automatic cloud sync. Export a project and import it on the other device."
+  },
+  {
+    "id": "faq27",
+    "name": "Can the assistant see my images?",
+    "description": "On Windows, send selected images to a compatible model. In external mode attach them yourself in the other service."
+  },
+  {
+    "id": "faq28",
+    "name": "Can I use my own prompts?",
+    "description": "Yes. Write, edit, save and reuse your own prompts in a project."
+  },
+  {
+    "id": "faq29",
+    "name": "Which tool should I animate with?",
+    "description": "Start with Grok. Google Flow may be economical with existing credits. For complex movements consider Seedance 2.5 if your budget allows."
+  }
+]

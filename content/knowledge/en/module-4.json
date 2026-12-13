@@ -1,0 +1,55 @@
+[
+  {
+    "id": "4-1",
+    "name": "Build a still prompt",
+    "category": "Module 4 · Still images",
+    "body": "State aspect ratio, references, subject, pose, place, framing, light and exclusions. Describe one instant before the action. Leave movement and speech to the animation brief.\n\nImage Prompt Creator puts the shot ID, purpose and attachment list above the block. Replace “same character as before” with visible traits from the reference. Aim for 120–180 words when the shot warrants that level of detail.",
+    "description": "4.1  ·  State aspect ratio, references, subject, pose, place, framing, light and exclusions."
+  },
+  {
+    "id": "4-2",
+    "name": "Vertical framing",
+    "category": "Module 4 · Still images",
+    "body": "Compose for 9:16. Leave space above the head and keep hands and key objects away from interface overlays. Check a phone-sized preview before accepting a frame.",
+    "media": "10.webp",
+    "description": "4.2  ·  Compose for 9:16."
+  },
+  {
+    "id": "4-3",
+    "name": "Vary shot size",
+    "category": "Module 4 · Still images",
+    "body": "Establish the room with a wide shot, frame the conversation over a shoulder, then cut close to a reaction. Use POV only when the viewer needs to see through the character’s eyes.",
+    "media": "3.webp",
+    "description": "4.3  ·  Establish the room with a wide shot, frame the conversation over a shoulder, then cut close to a reaction."
+  },
+  {
+    "id": "4-4",
+    "name": "Keep screen geography",
+    "category": "Module 4 · Still images",
+    "body": "Sketch the door, window and actors. Lock left and right from the camera’s viewpoint and match sightlines across cuts. An unexplained axis crossing can reverse the conversation.\n\nIn the classroom, note the 15 on the left and the 17 on the right. Plan a close-up. Which way should the first student look so the audience knows who he is watching?",
+    "media": "1.webp",
+    "description": "4.4  ·  Sketch the door, window and actors."
+  },
+  {
+    "id": "4-5",
+    "name": "Build a reusable set",
+    "category": "Module 4 · Still images",
+    "body": "Make a clean plate without people. Specify floor material, light direction and fixed landmarks. Attach it whenever you return to that room, even if the angle changes.",
+    "media": "7.webp",
+    "description": "4.5  ·  Make a clean plate without people."
+  },
+  {
+    "id": "4-6",
+    "name": "Fix common errors",
+    "category": "Module 4 · Still images",
+    "body": "Compare face, hands, wardrobe and background with approved references. Request one change at a time. For a missing sleeve, preserve the camera and everything outside that sleeve.",
+    "description": "4.6  ·  Compare face, hands, wardrobe and background with approved references."
+  },
+  {
+    "id": "4-7",
+    "name": "Use ChatGPT with Gemini as an alternative",
+    "category": "Module 4 · Still images",
+    "body": "Choose an available image tool outside Studio. Attach named references and paste the standalone prompt. Review the result before saving it in the project. If a feature is missing, check account access.",
+    "description": "4.7  ·  Choose an available image tool outside Studio."
+  }
+]

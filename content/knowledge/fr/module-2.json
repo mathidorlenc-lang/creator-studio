@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2-1",
+    "name": "Trouver une idée exploitable",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Une bonne histoire doit pouvoir être comprise rapidement.\n\nLe spectateur doit identifier le personnage principal, sa situation et le problème auquel il est confronté.\n\nQuelques structures narratives efficaces :\n\n- Une injustice que le protagoniste doit surmonter.\n- Un personnage sous-estimé qui développe une capacité inattendue.\n- Un mystère progressivement révélé.\n- Une situation ordinaire transformée par un événement extraordinaire.\n- Un personnage qui doit atteindre un objectif malgré un obstacle.\n- Une rivalité qui évolue au fil de l'histoire.\n\nL'originalité ne vient pas uniquement de l'univers. Elle vient aussi de la manière dont le conflit évolue.\n\nÉvite les concepts nécessitant trop de lieux, de personnages ou d'effets complexes dès ta première vidéo.",
+    "description": "2.1  ·  Une bonne histoire doit pouvoir être comprise rapidement."
+  },
+  {
+    "id": "2-2",
+    "name": "L'accroche",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Les premières secondes doivent donner une raison immédiate de continuer à regarder.\n\nUne bonne accroche peut montrer une situation inhabituelle, introduire une injustice ou poser une question implicite.\n\nExemple pédagogique :\n\nAu lieu de commencer par une longue présentation du personnage, commence directement par le moment où il découvre que toute sa classe possède un pouvoir exceptionnel, sauf lui.\n\nLe spectateur comprend immédiatement le problème et souhaite connaître la suite.\n\nÉvite les introductions trop longues, les explications sans conflit et les scènes où rien ne se passe.",
+    "media": "1.webp",
+    "description": "2.2  ·  Les premières secondes doivent donner une raison immédiate de continuer à regarder."
+  },
+  {
+    "id": "2-3",
+    "name": "Construire une progression narrative",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Une structure simple peut être utilisée :\n\n1. Accroche.\n2. Situation initiale.\n3. Apparition du problème.\n4. Aggravation.\n5. Découverte ou changement.\n6. Résolution partielle.\n7. Révélation ou ouverture.\n\nChaque scène doit apporter une information nouvelle.\n\nSi une scène n'améliore ni l'histoire, ni la compréhension, ni l'émotion du spectateur, elle peut probablement être supprimée ou raccourcie.",
+    "media": "4.webp",
+    "description": "2.3  ·  Une structure simple peut être utilisée "
+  },
+  {
+    "id": "2-4",
+    "name": "Écrire les dialogues",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Les dialogues doivent ressembler à de véritables conversations.\n\nPrivilégie des phrases courtes, directes et naturelles.\n\nChaque personnage doit réagir à ce que l'autre vient de dire.\n\nÉvite les dialogues artificiels conçus uniquement pour expliquer l'univers au spectateur.\n\nLis les dialogues à voix haute avant de commencer la production.\n\nSi une phrase est difficile à prononcer naturellement, elle sera probablement difficile à générer correctement.\n\nLe débit doit être suffisamment dynamique pour éviter les temps morts, sans devenir précipité ou incompréhensible.",
+    "description": "2.4  ·  Les dialogues doivent ressembler à de véritables conversations."
+  },
+  {
+    "id": "2-5",
+    "name": "Écrire une série en plusieurs parties",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Chaque épisode doit posséder un objectif narratif identifiable.\n\nNe termine pas une partie simplement parce qu'une durée arbitraire a été atteinte.\n\nTermine plutôt sur un événement qui donne envie de connaître la suite : révélation, décision importante, confrontation, danger ou question non résolue.\n\nPour les épisodes suivants, un récapitulatif très court peut aider les nouveaux spectateurs à comprendre l'histoire.\n\nUn récapitulatif de 5 à 10 secondes constitue un point de départ utile, à adapter selon la complexité de l'histoire.\n\nIl doit expliquer immédiatement la situation actuelle, et non raconter chaque détail des épisodes précédents.\n\nUtilise de préférence des extraits visuellement marquants déjà produits.",
+    "description": "2.5  ·  Chaque épisode doit posséder un objectif narratif identifiable."
+  },
+  {
+    "id": "2-6",
+    "name": "Découper avant de produire",
+    "category": "Module 2 · Storytelling et scénario",
+    "body": "Une fois le scénario validé, identifie les personnages, les lieux, les actions et les dialogues de chaque scène.\n\nDétermine ensuite quelles images seront nécessaires.\n\nNe commence pas à générer toutes les images avant d'avoir établi cette organisation.\n\nLe découpage permet de limiter les générations inutiles et d'assurer une meilleure continuité.\n\nConserve le scénario original et ne modifie pas les dialogues validés sans nécessité.\n\nDans Story Director, compte environ 0,3 seconde par mot comme point de départ. Sur six secondes, vingt mots ne laissent déjà plus de place à un regard. Chronomètre une lecture et réserve le temps des gestes avant de choisir la coupe.",
+    "description": "2.6  ·  Une fois le scénario validé, identifie les personnages, les lieux, les actions et les dialogues de chaque scène."
+  }
+]

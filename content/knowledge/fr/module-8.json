@@ -1,0 +1,45 @@
+[
+  {
+    "id": "8-1",
+    "name": "Valider avant de générer",
+    "category": "Module 8 · Production et crédits",
+    "body": "Le meilleur moyen d'économiser des crédits est de réduire les générations inutiles.\n\nValide ton scénario, tes personnages et ton découpage avant de produire les médias.\n\nÉvite de modifier entièrement l'histoire après avoir généré toutes les animations.",
+    "description": "8.1  ·  Le meilleur moyen d'économiser des crédits est de réduire les générations inutiles."
+  },
+  {
+    "id": "8-2",
+    "name": "Réutiliser les références",
+    "category": "Module 8 · Production et crédits",
+    "body": "Réutilise les images de référence des personnages et les descriptions de décors déjà validées.\n\nNe génère pas une nouvelle fiche de personnage pour chaque scène.",
+    "media": "2.webp",
+    "description": "8.2  ·  Réutilise les images de référence des personnages et les descriptions de décors déjà validées."
+  },
+  {
+    "id": "8-3",
+    "name": "Limiter les animations trop complexes",
+    "category": "Module 8 · Production et crédits",
+    "body": "Une animation contenant de nombreuses actions, plusieurs changements de décor et de longs dialogues risque davantage de produire des incohérences.\n\nDivise les scènes complexes en séquences plus simples.\n\nPrivilégie les durées courtes lorsque cela suffit.",
+    "description": "8.3  ·  Une animation contenant de nombreuses actions, plusieurs changements de décor et de longs dialogues risque davantage de produire des incohérences."
+  },
+  {
+    "id": "8-4",
+    "name": "Corriger uniquement le nécessaire",
+    "category": "Module 8 · Production et crédits",
+    "body": "Si seule une voix est incorrecte, refais la voix.\n\nSi un passage est trop long, raccourcis-le au montage.\n\nSi une image comporte un défaut localisé, demande une modification ciblée.\n\nNe recommence pas systématiquement l'intégralité d'une séquence.",
+    "description": "8.4  ·  Si seule une voix est incorrecte, refais la voix."
+  },
+  {
+    "id": "8-5",
+    "name": "Suivre sa consommation",
+    "category": "Module 8 · Production et crédits",
+    "body": "Les quotas et crédits peuvent varier selon les services, les modèles et les abonnements.\n\nUne méthode simple consiste à relever sa consommation avant et après un petit lot de générations.\n\nTu peux ainsi calculer ta propre consommation moyenne par animation et estimer le budget d'une vidéo.\n\nN'utilise pas une consommation mesurée sur un compte comme une règle universelle applicable à tous les utilisateurs.\n\nPrévois une marge pour les générations ratées.",
+    "description": "8.5  ·  Les quotas et crédits peuvent varier selon les services, les modèles et les abonnements."
+  },
+  {
+    "id": "8-6",
+    "name": "Produire par lots",
+    "category": "Module 8 · Production et crédits",
+    "body": "Lorsque tu réalises plusieurs vidéos, il peut être utile de regrouper les tâches similaires :\n\n- Développement des scénarios.\n- Préparation des personnages.\n- Création des images.\n- Animation.\n- Doublage.\n- Montage.\n\nCette organisation réduit les changements constants d'outils.\n\nCependant, conserve des étapes de validation pour éviter de produire en masse des images reposant sur une mauvaise référence.",
+    "description": "8.6  ·  Lorsque tu réalises plusieurs vidéos, il peut être utile de regrouper les tâches similaires "
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "description": "Réflexion · Scénarios · Préproduction · Génération de prompts · Analyse des images · Génération externe des images.\n\nUn compte gratuit permet de commencer.\n\nChatGPT Plus est recommandé pour les utilisateurs souhaitant produire régulièrement et bénéficier de quotas plus adaptés.\n\nL'assistant intégré à Creator Studio utilise exclusivement les permissions officiellement accordées au compte connecté. ChatGPT prépare aussi le découpage, analyse les références et aide à corriger images, prompts et textes de doublage. Pro peut convenir à un usage intensif.",
+    "url": "https://chatgpt.com",
+    "details": {
+      "À essayer": "Compare trois accroches pour un même conflit."
+    },
+    "lessons": [
+      "1-3",
+      "2-1",
+      "4-7"
+    ],
+    "source": 0
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "description": "Grok est le choix courant de la méthode pour les séquences narratives. Essaie une image, un geste et une caméra motivée. Contrôle visages, lèvres, voix et déplacements. Vérifie durées et quotas dans ton compte. Les paramètres de l’API ne décrivent pas forcément l’application.",
+    "url": "https://grok.com",
+    "details": {
+      "À essayer": "Teste un travelling lent sur une image."
+    },
+    "lessons": [
+      "5-1",
+      "5-5",
+      "5-11"
+    ],
+    "source": 8
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "description": "Voix off · Doublages · Correction des voix · Cohérence vocale des personnages.\n\nOffre gratuite : 10 000 crédits mensuels annoncés à la date du 13 décembre 2026.\n\nUsage gratuit non commercial avec attribution. Vérifie la licence commerciale avant d'utiliser les voix dans des vidéos monétisées.",
+    "url": "https://elevenlabs.io",
+    "details": {
+      "À essayer": "Teste une réplique avant de traiter un lot."
+    },
+    "lessons": [
+      "6-2",
+      "6-5"
+    ],
+    "source": 3
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "description": "Montage · Assemblage des animations · Synchronisation des voix · Sous-titres · Bruitages · Export final.\n\nCertaines fonctionnalités et ressources peuvent nécessiter un abonnement.",
+    "url": "https://www.capcut.com",
+    "details": {
+      "À essayer": "Fais coïncider une coupe avec un regard."
+    },
+    "lessons": [
+      "7-2",
+      "7-6"
+    ],
+    "source": 9
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "description": "Réflexion · Scénarios · Prompts · Analyse et génération externe d'images lorsque les fonctionnalités sont accessibles.\n\nCompatible avec Creator Studio en mode externe.",
+    "url": "https://gemini.google.com",
+    "details": {
+      "À essayer": "Compare le visage avec sa référence."
+    },
+    "lessons": [
+      "4-7"
+    ],
+    "source": 7
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "description": "Scénarios · Analyse · Amélioration des dialogues · Génération de prompts textuels · Questions pédagogiques.\n\nCompatible avec Creator Studio en mode externe par échange d'instructions et de réponses.\n\nÉchange manuel de texte uniquement.",
+    "url": "https://claude.ai",
+    "details": {
+      "À essayer": "Demande quelle réplique sonne faux et pourquoi."
+    },
+    "lessons": [
+      "1-4",
+      "2-4"
+    ],
+    "source": 10
+  },
+  {
+    "id": "flow",
+    "name": "Google Flow",
+    "source": 12,
+    "url": "https://flow.google/",
+    "lessons": [
+      "5-2"
+    ],
+    "details": {},
+    "description": "Plateforme vidéo. Essaie Omni Flash 1.2 ou Veo 3.1 Lite selon ton accès. Compare crédits disponibles, durée, résolution et coût des reprises. Les crédits inclus peuvent réduire la dépense, sans garantie."
+  },
+  {
+    "id": "seedance",
+    "name": "Seedance 2.5",
+    "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "source": 13,
+    "lessons": [
+      "5-3"
+    ],
+    "details": {},
+    "description": "Pour une scène exigeante, des références multiples ou un mouvement complexe. Déploiement annoncé sur Jimeng AI et Doubao Pro. Vérifie accès régional, version et coût avant de prévoir un budget supérieur. Le gain dépend du plan."
+  }
+]

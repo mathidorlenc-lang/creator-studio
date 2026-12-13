@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2-1",
+    "name": "A workable premise",
+    "category": "Module 2 · Storytelling",
+    "body": "Give someone a goal and put a visible obstacle in the way. A student can see tomorrow’s grades but loses one memory each time. Write down what the student risks before adding more world building.",
+    "description": "2.1  ·  Give someone a goal and put a visible obstacle in the way."
+  },
+  {
+    "id": "2-2",
+    "name": "Hook the viewer",
+    "category": "Module 2 · Storytelling",
+    "body": "Open on a question the viewer can see. Show the student holding a test dated tomorrow. Save the explanation for the moment they decide whether to look.",
+    "media": "1.webp",
+    "description": "2.2  ·  Open on a question the viewer can see."
+  },
+  {
+    "id": "2-3",
+    "name": "Build momentum",
+    "category": "Module 2 · Storytelling",
+    "body": "Move from a promise through a complication to a choice and its consequence. If removing a scene changes nothing, cut it. Each discovery should change the character’s next move.",
+    "media": "4.webp",
+    "description": "2.3  ·  Move from a promise through a complication to a choice and its consequence."
+  },
+  {
+    "id": "2-4",
+    "name": "Write spoken dialogue",
+    "category": "Module 2 · Storytelling",
+    "body": "Read the line aloud. Give each speaker a reason to answer and leave room for a reaction. Replace a speech about a forbidden door with “Who gave you that key?”",
+    "description": "2.4  ·  Read the line aloud."
+  },
+  {
+    "id": "2-5",
+    "name": "Continue a series",
+    "category": "Module 2 · Storytelling",
+    "body": "Give each episode a goal and a partial resolution. Save a continuity sheet with the last pose, props, secrets and who knows them. Open the next part with the consequence of that choice instead of a long recap.",
+    "description": "2.5  ·  Give each episode a goal and a partial resolution."
+  },
+  {
+    "id": "2-6",
+    "name": "Break down the approved script",
+    "category": "Module 2 · Storytelling",
+    "body": "Lock the lines before numbering shots. For every clip list duration, location, cast, action, sound, opening frame and exit. Give each required still an ID such as 7A and reuse it when only the camera moves.\n\nStory Director starts at roughly 0.3 seconds per word. Twenty words could fill six seconds before a single reaction. Time a read-through and reserve space for gestures before deciding where to cut.",
+    "description": "2.6  ·  Lock the lines before numbering shots."
+  }
+]

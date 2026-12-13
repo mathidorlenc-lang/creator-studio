@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6-1",
+    "name": "When to dub",
+    "category": "Module 6 · Voice and ElevenLabs",
+    "body": "Keep convincing speech. If only accent or clarity fails, mute the affected section, keep the video and replace the line. Restore room tone beneath it.",
+    "description": "6.1  ·  Keep convincing speech."
+  },
+  {
+    "id": "6-2",
+    "name": "Work with ElevenLabs",
+    "category": "Module 6 · Voice and ElevenLabs",
+    "body": "Pick a voice you have permission to use. Test a short sentence before processing a batch. Save voice and delivery settings per role and export each line with its shot ID.",
+    "description": "6.2  ·  Pick a voice you have permission to use."
+  },
+  {
+    "id": "6-3",
+    "name": "Narration that fits",
+    "category": "Module 6 · Voice and ElevenLabs",
+    "body": "Write in the present for an immediate thought. Break long sentences at natural breaths. Let the picture carry obvious actions and use narration for what the viewer cannot see.",
+    "description": "6.3  ·  Write in the present for an immediate thought."
+  },
+  {
+    "id": "6-4",
+    "name": "Sync dialogue",
+    "category": "Module 6 · Voice and ElevenLabs",
+    "body": "Align the first consonant with the mouth opening. Trim silence and compare the last syllable with the closing gesture. Re-record shorter phrasing only with approval.",
+    "description": "6.4  ·  Align the first consonant with the mouth opening."
+  },
+  {
+    "id": "6-5",
+    "name": "Credits and rights",
+    "category": "Module 6 · Voice and ElevenLabs",
+    "body": "Credit use depends on the model and task. Free output is for non-commercial use with attribution. Check the licence in effect at generation before monetising. Obtain consent before imitating anyone’s voice.\n\nKeep the date of generation and the applicable terms for each recording.",
+    "description": "6.5  ·  Credit use depends on the model and task."
+  }
+]

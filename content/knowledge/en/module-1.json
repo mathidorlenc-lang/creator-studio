@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1-1",
+    "name": "How the workflow fits together",
+    "category": "Module 1 · AI video basics",
+    "body": "Write a story, plan stills, then animate each one externally. Cut the clips into a sequence and check it without sound. If the story is unclear, revise the shots before paying for voices.",
+    "media": "9.webp",
+    "description": "1.1  ·  Write a story, plan stills, then animate each one externally."
+  },
+  {
+    "id": "1-2",
+    "name": "Choose your tools",
+    "category": "Module 1 · AI video basics",
+    "body": "ChatGPT leads ideation, dialogue, characters, sets, shot planning, prompts and voice scripts. Generate and correct stills on the ChatGPT site. Animate in Grok, optionally fix voices in ElevenLabs and edit in CapCut. Gemini is an image alternative and Claude a writing alternative. Google Flow may save money with existing credits. Seedance 2.5 targets demanding shots at a potentially higher cost.",
+    "description": "ChatGPT leads ideation, dialogue, characters, sets, shot planning, prompts and voice scripts."
+  },
+  {
+    "id": "1-3",
+    "name": "Starting for free",
+    "category": "Module 1 · AI video basics",
+    "body": "Projects, lessons, skills and examples are free. Try a free assistant in external mode. Consider Plus for regular work or Pro for heavier use only if useful. Media services have separate limits and terms.",
+    "description": "1.3  ·  Projects, lessons, skills and examples are free."
+  },
+  {
+    "id": "1-4",
+    "name": "What is a skill?",
+    "category": "Module 1 · AI video basics",
+    "body": "A skill is a reusable brief with supporting notes. Story Director plans scenes, Image Prompt Creator describes stills and Animation Director stages motion. In external mode copy your brief into Claude, ChatGPT, Gemini or another assistant and paste the answer back.",
+    "description": "1.4  ·  A skill is a reusable brief with supporting notes."
+  }
+]

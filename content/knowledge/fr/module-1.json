@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1-1",
+    "name": "Comment fonctionne cette méthode ?",
+    "category": "Module 1 · Les bases de la vidéo IA",
+    "body": "La création d'une vidéo IA narrative repose sur plusieurs étapes indépendantes.\n\nContrairement à une vidéo générée intégralement à partir d'une seule phrase, cette méthode permet de contrôler précisément les personnages, le scénario, les dialogues et les scènes.\n\nOn commence par préparer une histoire. On crée ensuite des images fixes correspondant aux différentes scènes. Ces images servent de point de départ à un générateur vidéo, qui leur ajoute des mouvements, des expressions et éventuellement des dialogues.\n\nLes séquences obtenues sont finalement assemblées dans un logiciel de montage.\n\nCette séparation donne davantage de contrôle sur la qualité finale et permet de corriger une scène sans recommencer toute la vidéo.",
+    "media": "9.webp",
+    "description": "1.1  ·  La création d'une vidéo IA narrative repose sur plusieurs étapes indépendantes."
+  },
+  {
+    "id": "1-2",
+    "name": "Les outils nécessaires",
+    "category": "Module 1 · Les bases de la vidéo IA",
+    "body": "ChatGPT est au centre de la production. Il prépare les idées, dialogues, personnages, décors, découpages, prompts et textes de voix. Génère et corrige les images sur le site de ChatGPT. Anime-les dans Grok, remplace uniquement les voix nécessaires avec ElevenLabs et monte dans CapCut. Gemini reste une alternative pour les images, Claude pour les textes. Google Flow peut réduire les dépenses selon les crédits. Seedance 2.5 vise des mouvements exigeants avec un budget potentiellement supérieur.",
+    "description": "ChatGPT est au centre de la production."
+  },
+  {
+    "id": "1-3",
+    "name": "Peut-on commencer gratuitement ?",
+    "category": "Module 1 · Les bases de la vidéo IA",
+    "body": "Creator Studio, sa formation, ses skills et ses exemples de prompts sont gratuits.\n\nTu peux commencer avec un assistant IA gratuit.\n\nUn abonnement ChatGPT Plus est recommandé si tu souhaites produire régulièrement, bénéficier de quotas plus confortables et utiliser davantage de fonctionnalités.\n\nUn abonnement Pro peut être utile pour une production intensive, mais il n'est pas nécessaire pour apprendre.\n\nLes générateurs d'images, d'animations et de voix peuvent posséder leurs propres limitations ou abonnements.\n\nCommence par tester ton workflow avant d'acheter plusieurs services.",
+    "description": "1.3  ·  Creator Studio, sa formation, ses skills et ses exemples de prompts sont gratuits."
+  },
+  {
+    "id": "1-4",
+    "name": "Comprendre les skills",
+    "category": "Module 1 · Les bases de la vidéo IA",
+    "body": "Un skill est un ensemble d'instructions spécialisées destiné à une intelligence artificielle.\n\nIl permet de lui transmettre une méthodologie précise, des règles, des formats de réponse et des exigences de qualité.\n\nAu lieu de réexpliquer constamment comment rédiger un scénario ou un prompt, tu peux utiliser un skill qui contient déjà ces instructions.\n\nNotre méthode repose sur trois skills correspondant aux trois grandes phases de la préproduction : scénario, image et animation.\n\nDans Creator Studio, tu peux sélectionner un skill dans l'assistant intégré ou le copier dans ton assistant externe.\n\nLorsque ton IA ne prend pas nativement en charge le format Agent Skills, utilise son contenu comme instructions textuelles et joins les ressources nécessaires.",
+    "description": "1.4  ·  Un skill est un ensemble d'instructions spécialisées destiné à une intelligence artificielle."
+  }
+]

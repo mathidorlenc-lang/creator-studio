@@ -1,0 +1,14 @@
+interface:
+  display_name: TikTok Image Prompt Creator
+  short_description: Prompts anglais pour images TikTok 9:16
+  default_prompt: Utilise $tiktok-image-prompt-creator pour rédiger les prompts des
+    images 7A et 7B à partir de mon registre validé.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

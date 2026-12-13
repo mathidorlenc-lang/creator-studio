@@ -1,0 +1,40 @@
+[
+  {
+    "id": "3-1",
+    "name": "Créer une fiche de personnage",
+    "category": "Module 3 · Personnages et style",
+    "body": "Chaque personnage principal doit posséder une identité stable.\n\nSa fiche peut comprendre :\n\n- Son nom.\n- Son âge apparent.\n- Sa silhouette.\n- Son visage.\n- Sa coiffure.\n- Ses vêtements.\n- Ses accessoires.\n- Sa personnalité.\n- Son expression habituelle.\n- Sa voix.\n- Son rôle dans l'histoire.\n\nLes caractéristiques visuelles permanentes doivent rester identiques d'une scène à l'autre.",
+    "media": "10.webp",
+    "description": "3.1  ·  Chaque personnage principal doit posséder une identité stable."
+  },
+  {
+    "id": "3-2",
+    "name": "Générer une image de référence",
+    "category": "Module 3 · Personnages et style",
+    "body": "Crée une image de référence claire avant de produire les scènes de l'histoire.\n\nUne vue du corps entier permet de définir la silhouette, les proportions et la tenue.\n\nUne vue rapprochée du visage peut également être utile.\n\nChoisis une référence dont les détails sont facilement identifiables.\n\nLorsque tu génères une nouvelle scène, joins cette référence à l'outil d'image si celui-ci le permet.\n\nUn prompt textuel seul ne suffit pas toujours à garantir une parfaite continuité.",
+    "media": "2.webp",
+    "description": "3.2  ·  Crée une image de référence claire avant de produire les scènes de l'histoire."
+  },
+  {
+    "id": "3-3",
+    "name": "Choisir un style graphique",
+    "category": "Module 3 · Personnages et style",
+    "body": "Le style graphique doit rester constant sur l'ensemble d'une vidéo.\n\nDifférents styles sont possibles :\n\n- Animation 3D stylisée.\n- Animation cinématographique.\n- Personnages en verre prismatique.\n- Personnages cartoon.\n- Univers fantastiques.\n- Personnages anthropomorphes.\n\nChoisis un style adapté à ton histoire et aux possibilités des générateurs utilisés.\n\nUn style visuellement spectaculaire n'est pas nécessairement le plus efficace s'il est difficile à reproduire dans chaque scène.\n\nObserve le portrait dans le couloir. Les facettes du visage accrochent la lumière bleue tandis que le tissu reste opaque. Pour reproduire ce contraste, nomme séparément les matériaux de la peau et de la veste. Vérifie que le regard reste lisible.",
+    "media": "3.webp",
+    "description": "3.3  ·  Le style graphique doit rester constant sur l'ensemble d'une vidéo."
+  },
+  {
+    "id": "3-4",
+    "name": "Gérer les variantes",
+    "category": "Module 3 · Personnages et style",
+    "body": "Si un personnage change de vêtements, d'âge, de morphologie ou d'apparence au cours de l'histoire, crée une référence distincte pour cette variante.\n\nExemple : un personnage peut posséder une version avant entraînement et une version après entraînement.\n\nÉvite de générer ces changements de manière improvisée au milieu de la production.",
+    "description": "3.4  ·  Si un personnage change de vêtements, d'âge, de morphologie ou d'apparence au cours de l'histoire, crée une référence distincte pour cette variante."
+  },
+  {
+    "id": "3-5",
+    "name": "Conserver une voix stable",
+    "category": "Module 3 · Personnages et style",
+    "body": "Définis également une identité vocale pour chaque personnage.\n\nPrécise notamment :\n\n- Le timbre.\n- L'âge apparent de la voix.\n- L'accent.\n- Le débit habituel.\n- L'attitude.\n- L'énergie.\n\nLa voix peut exprimer différentes émotions sans changer complètement d'identité.\n\nRéutilise la même description vocale dans les prompts d'animation lorsque cela est pertinent.\n\nSi les voix générées restent trop variables, utilise ElevenLabs pour produire un doublage plus cohérent.",
+    "description": "3.5  ·  Définis également une identité vocale pour chaque personnage."
+  }
+]

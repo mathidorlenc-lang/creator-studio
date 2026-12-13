@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6-1",
+    "name": "Quand refaire une voix ?",
+    "category": "Module 6 · Voix et ElevenLabs",
+    "body": "Les voix intégrées à Grok peuvent être suffisantes pour certaines scènes.\n\nCependant, il peut être nécessaire de refaire une voix lorsque :\n\n- Le personnage change de timbre entre les clips.\n- La voix paraît robotique.\n- L'accent est incorrect.\n- La prononciation est mauvaise.\n- L'émotion n'est pas convaincante.\n- La narration doit être enregistrée indépendamment.\n\nNe régénère pas automatiquement une animation visuellement réussie uniquement à cause de sa voix.",
+    "description": "6.1  ·  Les voix intégrées à Grok peuvent être suffisantes pour certaines scènes."
+  },
+  {
+    "id": "6-2",
+    "name": "Utiliser ElevenLabs",
+    "category": "Module 6 · Voix et ElevenLabs",
+    "body": "ElevenLabs permet de générer des voix à partir d'un texte.\n\nChoisis une voix adaptée au personnage, conserve ses réglages et réutilise-la pour les scènes suivantes.\n\nTu peux préparer plusieurs pistes correspondant aux différents personnages.\n\nUtilise la même identité vocale pour un personnage tout au long de la série.\n\nLorsque le modèle vocal choisi permet des indications d'interprétation, utilise-les pour préciser les émotions.\n\nLes balises prises en charge dépendent du modèle sélectionné.",
+    "description": "6.2  ·  ElevenLabs permet de générer des voix à partir d'un texte."
+  },
+  {
+    "id": "6-3",
+    "name": "Préparer une narration",
+    "category": "Module 6 · Voix et ElevenLabs",
+    "body": "Une narration doit apporter une information que les images seules ne transmettent pas suffisamment.\n\nÉvite de décrire exactement ce que le spectateur voit déjà.\n\nPour une histoire racontée après les événements, utilise naturellement le passé.\n\nLorsqu'un personnage exprime une réflexion, une intention ou une réaction actuelle, le présent est souvent préférable.\n\nAdapte la narration au contexte plutôt que d'imposer systématiquement un seul temps grammatical.",
+    "description": "6.3  ·  Une narration doit apporter une information que les images seules ne transmettent pas suffisamment."
+  },
+  {
+    "id": "6-4",
+    "name": "Synchroniser les voix",
+    "category": "Module 6 · Voix et ElevenLabs",
+    "body": "Importe les pistes audio dans CapCut.\n\nPlace chaque dialogue au moment où le personnage est censé parler.\n\nAjuste les coupes, les silences et les éventuels décalages.\n\nLorsque la synchronisation labiale n'est pas parfaite, privilégie les plans où le visage n'est pas constamment visible de très près.",
+    "description": "6.4  ·  Importe les pistes audio dans CapCut."
+  },
+  {
+    "id": "6-5",
+    "name": "Crédits et droits",
+    "category": "Module 6 · Voix et ElevenLabs",
+    "body": "Consulte la fiche ElevenLabs pour les crédits actuels.\n\nCes crédits ne correspondent pas nécessairement à un nombre fixe de minutes : cela dépend du modèle et du type de génération.\n\nPour une vidéo monétisée ou utilisée commercialement, vérifie les conditions applicables et utilise une offre autorisant cet usage.\n\nN'imite pas la voix réelle d'une autre personne sans les autorisations nécessaires.\n\nL’offre gratuite est destinée à un usage non commercial avec attribution. Un abonnement ultérieur ne suffit pas à établir les droits d’un ancien enregistrement.",
+    "description": "6.5  ·  Consulte la fiche ElevenLabs pour les crédits actuels."
+  }
+]
