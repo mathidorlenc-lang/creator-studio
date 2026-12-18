@@ -60,3 +60,5 @@ fs.writeFileSync(outDir + "/.nojekyll", "");
 fs.copyFileSync("content/RIGHTS.md", outDir + "/RIGHTS.txt");
 packageSkills(outDir, cat.skills);
 fs.copyFileSync("THIRD_PARTY_NOTICES.txt", outDir + "/THIRD_PARTY_NOTICES.txt");
+
+fs.copyFileSync("LICENSE", outDir + "/LICENSE.txt");

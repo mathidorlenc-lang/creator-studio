@@ -1,7 +1,6 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
-const { version } = JSON.parse(fs.readFileSync("package.json", "utf8"));
 const root = path.resolve("web-dist");
 const types = {
   ".svg": "image/svg+xml",
@@ -32,7 +31,6 @@ http
       );
       if (url === "/") url = "/index.html";
       const files = {
-        "/setup.exe": `release/Creator Studio Setup ${version}.exe`,
         "/windows.zip": "release/Creator-Studio-Portable.zip",
         "/source.zip": "web-preview/source.zip",
         "/SHA256SUMS.txt": "release/SHA256SUMS.txt",
@@ -46,10 +44,10 @@ http
           payload.links.source = "./source.zip";
         if (
           !payload.links.windows &&
-          ["/setup.exe", "/windows.zip", "/SHA256SUMS.txt"].every(available)
+          ["/windows.zip", "/SHA256SUMS.txt"].every(available)
         )
           Object.assign(payload.links, {
-            windows: "./setup.exe",
+            windows: "./windows.zip",
             portable: "./windows.zip",
             checksums: "./SHA256SUMS.txt",
           });
@@ -72,11 +70,6 @@ http
       const stat = fs.lstatSync(file);
       if (!stat.isFile()) throw Error();
       res.writeHead(200, {
-        ...(url === "/setup.exe"
-          ? {
-              "Content-Disposition": `attachment; filename="Creator Studio Setup ${version}.exe"`,
-            }
-          : {}),
         "Content-Type": types[path.extname(file)] || "application/octet-stream",
         "Content-Length": stat.size,
         "Cache-Control": "no-store",

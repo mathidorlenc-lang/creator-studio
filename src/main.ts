@@ -44,6 +44,8 @@ else
           contextIsolation: true,
           nodeIntegration: false,
           sandbox: true,
+          webviewTag: false,
+          navigateOnDragDrop: false,
           devTools: !packaged,
         },
       });
@@ -90,7 +92,11 @@ else
         clipboard.writeText(z.string().max(2000000).parse(s)),
       );
       handle("save", (v) => {
-        media.save(state.parse(v));
+        const parsed = state.parse(v);
+        for (const p of parsed.projects)
+          for (const item of p.items)
+            if (item.src && !item.asset) checkImage(item.src);
+        media.save(parsed);
       });
       handle("storeImage", (v) => media.put(checkImage(v)));
       handle("original", (v) => media.original(z.string().parse(v)));

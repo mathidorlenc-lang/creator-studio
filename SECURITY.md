@@ -4,7 +4,7 @@
 
 If enabled, use **Security → Report a vulnerability** on the official repository. If unavailable, request a private contact from the maintainer without disclosing details publicly. Do not file a public issue or pull request for a vulnerability.
 
-Include the version, platform, impact and minimal reproduction using synthetic data. Never send tokens, passwords, OAuth callback URLs, session files, private conversations, project exports or personal information. Only the current preview is under active development. No response deadline is guaranteed.
+Include the version, platform, impact and minimal reproduction using synthetic data. Never send tokens, passwords, OAuth callback URLs, session files, private conversations, project exports or personal information. Only the latest version is under active development. No response deadline is guaranteed.
 
 Local project data, clipboard contents and exported files can contain private information. Use a private device and a dedicated hosting origin. Web mode uses manual exchanges. The optional Windows assistant sends selected context to the service on request. Only the Electron main process handles authentication tokens. Sign out before leaving the machine. If remote revocation is unconfirmed, disconnect the app from ChatGPT settings. Use separate Windows profiles on shared devices.
 

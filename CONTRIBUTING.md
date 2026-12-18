@@ -1,6 +1,6 @@
 # Contribuer à Creator Studio · Contributing
 
-Les propositions en français et en anglais sont bienvenues. Le nom et le logo sont validés. Consultez les licences du code et des contenus. Ne diffusez aucun contenu sans autorisation. [Sécurité](SECURITY.md) · [Droits](content/RIGHTS.md) · [Architecture](docs/TECHNIQUE.md)
+Les propositions en français et en anglais sont bienvenues. Consultez les licences du code et des contenus. Ne diffusez aucun contenu sans autorisation. [Sécurité](SECURITY.md) · [Droits](content/RIGHTS.md) · [Architecture](docs/TECHNIQUE.md)
 
 ## Préparer le poste
 
@@ -47,14 +47,14 @@ Le dernier scénario réutilise le projet fictif créé par `npm run test:web` e
 
 ## Distribution Windows
 
-Installer NSIS 3 à son emplacement standard ou définir MAKENSIS avec le chemin absolu de makensis.exe. `npm run dist` reconstruit Electron, prépare le dossier portable et produit l’installateur, le ZIP et SHA256SUMS.txt dans release. Extraire le ZIP entier et utiliser `node scripts/check-package.mjs chemin/vers/portable/electron.exe` pour contrôler un paquet avec un profil temporaire. Ces fichiers ne sont pas signés. Respecter les protections du système.
+Lancez npm run dist pour le portable ou npm run stage pour les quatre archives locales. Vérifiez le ZIP extrait selon le [guide de publication](docs/PUBLICATION.md). Le paquet Windows est non signé.
 
 ## Proposer une modification
 
-Cherchez un doublon dans Issues. Décrivez une anomalie avec le modèle bug ou une idée avec enhancement. Pour une faille, suivez SECURITY.md en privé. Créez une branche dédiée dans votre fork, limitez les changements au sujet, ajoutez une régression automatisée si possible et vérifiez le diff. Ouvrez une pull request en indiquant le besoin, la solution, les tests et les limites. Utilisez uniquement des captures anonymisées et autorisées. Excluez profils, exports, journaux, fichiers .env, builds et identifiants.
+Cherchez un doublon dans Issues. Décrivez une anomalie avec le modèle bug ou une idée avec feature. Pour une faille, suivez SECURITY.md en privé. Créez une branche dédiée dans votre fork, limitez les changements au sujet, ajoutez une régression automatisée si possible et vérifiez le diff. Ouvrez une pull request en indiquant le besoin, la solution, les tests et les limites. Utilisez uniquement des captures anonymisées et autorisées. Excluez profils, exports, journaux, fichiers .env, builds et identifiants.
 
 ## English quick start
 
-Check existing issues, fork and create a topic branch. Use Node 24, npm and Windows x64 for full verification. Install Chrome for web checks and NSIS 3 for Windows packaging. The build uses tar.exe on Windows or zip elsewhere. Run the command blocks above in order. Keep the preview server running in a separate terminal. UI tests overwrite the system clipboard. Run `npm start` for Electron and `npm run dist` for an unsigned local build.
+Check existing issues, fork and create a topic branch. Use Node 24, npm and Windows x64 for full verification. Install Chrome for web checks. The build uses tar.exe on Windows or zip elsewhere. Run the command blocks above in order. Keep the preview server running in a separate terminal. UI tests overwrite the system clipboard. Run `npm start` for Electron and `npm run dist` for an unsigned local build.
 
 Keep educational changes paired in content/knowledge/fr and content/knowledge/en and translate both interface dictionaries. Keep IDs stable. Never execute skill files, generate media, add tracking or expose credentials to the renderer. Submit one focused pull request with reproduction steps, tests, limitations and sanitized screenshots where helpful. Use synthetic data. Report vulnerabilities privately as described in SECURITY.md.

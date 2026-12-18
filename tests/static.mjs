@@ -39,6 +39,7 @@ try {
       document.querySelector("link[rel=icon]").href,
       "./Creator-Studio-Skills.zip",
       "./RIGHTS.txt",
+      "./LICENSE.txt",
       "./THIRD_PARTY_NOTICES.txt",
     ];
     return Promise.all(urls.map(async (url) => (await fetch(url)).ok));

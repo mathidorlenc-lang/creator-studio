@@ -1,4 +1,4 @@
-# Architecture et limites de la préversion
+# Architecture et limites
 
 ## Plateformes partagées
 
@@ -10,7 +10,7 @@ Le navigateur utilise une transaction IndexedDB par sauvegarde et un numéro de 
 
 Vite compile React et les traductions. esbuild regroupe le processus principal et le preload. Electron charge uniquement le fichier local compilé. Le rendu isolé et sandboxé ne reçoit que les méthodes de src/preload.ts. La CSP interdit le réseau direct et le HTML brut des articles n’est pas évalué. Le processus principal vérifie le cadre appelant et valide les structures avec Zod. Les liens HTTPS autorisés ouvrent le navigateur système. Les images de Markdown sont locales. Aucun outil d’exécution ou de création de médias n’est fourni au modèle.
 
-Le moteur officiel reste intact dans le paquet portable. Le script scripts/portable.mjs prépare app.asar avec @electron/asar et un manifeste minimal. Il copie le contenu éditorial séparément. NSIS compile le programme d’installation depuis les fichiers portables. Ne distribuer que les trois fichiers indiqués dans le README.
+Le moteur officiel reste intact dans le paquet portable. Le script scripts/portable.mjs prépare app.asar avec @electron/asar et un manifeste minimal. Il copie le contenu éditorial séparément. Seul le portable x64 est distribué pour Windows.
 
 ## Données locales
 
@@ -41,4 +41,4 @@ Implémentation indépendante du flux documenté avec jose et le SDK TypeScript 
 
 ## Vérification
 
-Les tests unitaires couvrent la composition du contexte, les contenus, l’import et la séparation des secrets. Le test OAuth utilise une paire RSA éphémère, un vrai rappel local et des réponses HTTP simulées. Il vérifie notamment nonce, PKCE, absence de permission, découverte des modèles, flux, quota, erreur réseau et déconnexion. Un essai distinct sur une session réelle a validé le catalogue et une réponse de texte. Le renouvellement réel reste à confirmer. Les tests Electron utilisent un profil temporaire. Les boîtes de sélection de fichier sont remplacées par des chemins de test, la lecture et l’écriture sont réelles.
+Les tests unitaires couvrent la composition du contexte, les contenus, l’import et la séparation des secrets. Le test OAuth utilise une paire RSA éphémère, un vrai rappel local et des réponses HTTP simulées. Il vérifie notamment nonce, PKCE, absence de permission, découverte des modèles, flux, quota, erreur réseau et déconnexion. Une connexion réelle nécessite une autorisation personnelle et peut être refusée. Les tests Electron utilisent un profil temporaire. Les boîtes de sélection de fichier sont remplacées par des chemins de test, la lecture et l’écriture sont réelles.

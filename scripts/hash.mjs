@@ -4,15 +4,7 @@ fs.writeFileSync(
   "release/SHA256SUMS.txt",
   fs
     .readdirSync("release")
-    .filter(
-      (x) =>
-        x === "Creator-Studio-Portable.zip" ||
-        x.endsWith(
-          " " +
-            JSON.parse(fs.readFileSync("package.json", "utf8")).version +
-            ".exe",
-        ),
-    )
+    .filter((x) => x === "Creator-Studio-Portable.zip")
     .map(
       (x) =>
         createHash("sha256")

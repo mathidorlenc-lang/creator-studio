@@ -24,7 +24,9 @@ export function publicLinks(config: typeof brand, version: string, slug = "") {
     bug: issues && issues + "/new?template=bug.md",
     feature: issues && issues + "/new?template=feature.md",
     windows: config.releaseReady
-      ? config.windows || asset("Creator.Studio.Setup." + version + ".exe")
+      ? config.windows ||
+        config.portable ||
+        asset("Creator-Studio-Portable.zip")
       : "",
     portable: config.releaseReady
       ? config.portable || asset("Creator-Studio-Portable.zip")

@@ -14,11 +14,24 @@ fs.writeFileSync(
   join(stage, "package.json"),
   JSON.stringify({ name, version, productName, main, type }),
 );
+const approved = new Set(
+  fs.readFileSync("scripts/source-files.txt", "utf8").trim().split(/\r?\n/),
+);
 function copyChecked(from, to) {
   fs.cpSync(from, to, {
     recursive: true,
     filter(file) {
       if (file.endsWith(".gitkeep")) return false;
+      const key = file.replaceAll("\\", "/");
+      if (
+        fs.lstatSync(file).isFile() &&
+        !(from === "content"
+          ? approved.has(key)
+          : /^dist\/(?:assets\/[\w.-]+\.(?:js|woff2|css|svg)|(?:main|preload)\.cjs|index\.html|Creator-Studio-Skills\.zip)$/.test(
+              key,
+            ))
+      )
+        throw Error("Unexpected file " + key);
       if (
         fs.lstatSync(file).isSymbolicLink() ||
         /(^|[\\/])\.|\.(?:log|bak|tmp|bin|pem|key|map)$/i.test(file)

@@ -38,7 +38,7 @@ test("repository and versioned downloads have independent activation", () => {
   );
   assert.equal(
     ready.windows,
-    links.repository + "/releases/download/v1/Creator.Studio.Setup.1.exe",
+    links.repository + "/releases/download/v1/Creator-Studio-Portable.zip",
   );
   assert.ok(ready.portable.endsWith("Creator-Studio-Portable.zip"));
   assert.ok(ready.checksums.endsWith("SHA256SUMS.txt"));

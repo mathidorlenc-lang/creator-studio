@@ -1,3 +1,4 @@
+import { checkImage } from "./imports.ts";
 import { available } from "./models.ts";
 import { app, safeStorage, shell } from "electron";
 import { createHash, randomBytes } from "node:crypto";
@@ -65,6 +66,12 @@ function callback(
           return;
         }
         res.setHeader("Cache-Control", "no-store");
+        res.setHeader("Referrer-Policy", "no-referrer");
+        res.setHeader("Content-Type", "text/plain; charset=utf-8");
+        res.setHeader(
+          "Content-Security-Policy",
+          "default-src 'none'; frame-ancestors 'none'",
+        );
         res.end(
           "Return to the desktop application. Vous pouvez fermer cet onglet.",
         );
@@ -91,7 +98,10 @@ function callback(
         finish();
         reject(Error("network"));
       };
-      const timer = setTimeout(fail, 180000);
+      const timer = setTimeout(() => {
+        finish();
+        reject(Error("loginTimeout"));
+      }, 180000);
       server.on("error", fail).listen(0, "127.0.0.1", () => {
         const addr = server.address();
         if (!addr || typeof addr === "string") return fail();
@@ -185,6 +195,7 @@ const errorKey = (e: unknown) =>
     : e instanceof Error &&
         [
           "network",
+          "loginTimeout",
           "denied",
           "offline",
           "expired",
@@ -287,6 +298,7 @@ export async function generate(raw: unknown, emit: (s: string) => void) {
     const q = request.parse(raw),
       p = read();
     await ready(p);
+    q.images.forEach(checkImage);
     const api = new OpenAI({
       apiKey: p.access!,
       baseURL: resource,

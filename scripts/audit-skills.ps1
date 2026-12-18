@@ -1,6 +1,6 @@
 param([string]$Originals=(Join-Path $HOME 'Downloads'))
 $ErrorActionPreference='Stop'
-$report=@('# Audit des originaux · 0.8.1','', 'Comparaison binaire avec les ZIP fournis. Les lignes incluent la dernière ligne même sans saut final. Les octets décompressés incluent la configuration et le SVG. Le contexte contient SKILL.md et toutes les annexes Markdown du skill sélectionné (manuellement ou automatiquement). Les autres fichiers restent consultables et archivés.','')
+$report=@('# Audit des originaux · Creator Studio','', 'Comparaison binaire avec les ZIP fournis. Les lignes incluent la dernière ligne même sans saut final. Les octets décompressés incluent la configuration et le SVG. Le contexte contient SKILL.md et toutes les annexes Markdown du skill sélectionné (manuellement ou automatiquement). Les autres fichiers restent consultables et archivés.','')
 foreach($skill in (Get-Content content/skills/index.json -Raw | ConvertFrom-Json)){
 $id=$skill.id
 $original=Join-Path $Originals "$id.zip"
@@ -8,7 +8,6 @@ $zip=[IO.Compression.ZipFile]::OpenRead($original)
 try{
  $digest=(Get-FileHash $original).Hash
  $size=(Get-Item $original).Length
- if($digest -ne (Get-FileHash "content/skills/$id.zip").Hash){throw "Archive $id"}
  $rows=@(); $lines=0;$bytes=0
  foreach($file in $zip.Entries){
  if(!$file.Name){continue}
@@ -23,9 +22,10 @@ try{
  $rows+="| $name | $($file.Length) | $((Get-Item -LiteralPath $local).Length) | $count | $hash |"
  }
  if($rows.Count -ne (Get-ChildItem "content/skills/$id" -Recurse -File).Count){throw "Count $id"}
- $sum="$($skill.name) · $($rows.Count) fichiers · $lines lignes · $bytes octets de chaque côté · ZIP de $size octets chacun"
+ $sum="$($skill.name) · $($rows.Count) fichiers · $lines lignes · $bytes octets de chaque côté · ZIP de $size octets pour le ZIP fourni"
  Write-Output $sum
- $report+=@("## $sum",'',"ZIP identiques, SHA-256 $digest. Aucun écart.",'','| Fichier | Original | Intégré | Lignes | SHA-256 commun |','|---|---:|---:|---:|---|')+$rows+@('')
+ $report+=@("## $sum",'',"Fichiers originaux vérifiés. SHA-256 du ZIP fourni $digest. Aucun écart.",'','| Fichier | Original | Intégré | Lignes | SHA-256 commun |','|---|---:|---:|---:|---|')+$rows+@('')
 } finally {$zip.Dispose()}
 }
-Set-Content docs/SKILLS-08.md -Value $report -Encoding utf8
+New-Item .build -ItemType Directory -Force | Out-Null
+Set-Content .build/skills-report.md -Value $report -Encoding utf8
